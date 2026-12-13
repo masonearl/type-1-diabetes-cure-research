@@ -1,0 +1,108 @@
+<div id="t1" data-mode="usual">
+  <div class="mast">
+    <span class="kicker">Type 1 diabetes <b> / </b> Research notes</span>
+    <a href="https://github.com/masonearl/type-1-diabetes-cure-research">Data &amp; code ↗</a>
+  </div>
+  <h1>What would a cure have to fix?</h1>
+  <p class="lede">Beta cells sense rising glucose and release insulin. In type 1 diabetes, immune cells attack them. A lasting solution needs <strong>enough working cells</strong> and <strong>a way to keep them working safely.</strong></p>
+  <nav aria-label="Research sections">
+    <a href="#mechanism">01 &nbsp; Mechanism</a><a href="#evidence">02 &nbsp; Human studies</a><a href="#contribute">03 &nbsp; Contribute</a>
+  </nav>
+  <section id="mechanism">
+    <h2>Follow the signal after a meal</h2>
+    <div class="choices" role="group" aria-label="Compare mechanisms" hidden>
+      <button data-mode="usual" aria-pressed="true">Usual response</button>
+      <button data-mode="loss">Type 1</button>
+      <button data-mode="supply">Supplied insulin</button>
+      <button data-mode="graft">New cells</button>
+      <button data-mode="goal">Protected cells</button>
+    </div>
+    <div class="lab">
+      <div class="visual">
+        @@SCENE@@
+        <div class="legend"><span>⬡ Glucose</span><span>▲ Insulin</span><span>● C-peptide</span></div>
+      </div>
+      <div class="explain" aria-live="polite" aria-atomic="true">
+        <span class="kicker" id="step">01 / 05 · Feedback</span>
+        <h3 id="state-title">The signal adjusts itself</h3>
+        <p id="state-copy">A meal raises blood glucose. Beta cells in clusters called islets release insulin along with C-peptide. As glucose falls, the signal eases.</p>
+        <dl>
+          <div><dt>Insulin source</dt><dd id="source">Your beta cells</dd></div>
+          <div><dt>C-peptide</dt><dd id="peptide">Rises with a meal</dd></div>
+          <div><dt>Immune attack</dt><dd id="risk">Absent in this example</dd></div>
+        </dl>
+        <a id="related" href="#paths">Explore the three research paths ↓</a>
+      </div>
+    </div>
+    <p class="note">Conceptual view. Shapes and counts are symbolic. Donor cells are shown together for comparison, regardless of transplant site. This model cannot predict glucose, dosing or personal outcomes.</p>
+    <noscript><p>In type 1, beta-cell loss weakens the feedback loop. Supplied insulin acts on tissues without producing C-peptide. New cells could respond to meals again, but immune protection remains a challenge.</p></noscript>
+    <details class="fold"><summary>How does insulin change blood glucose?</summary>
+      <p>Muscle and fat cells move more GLUT4 transporters to their surface, which lets more glucose enter. Insulin also tells the liver to release less glucose. Both effects help glucose fall. Other tissues can take up glucose without this signal.</p>
+      <p>Supplied insulin acts through the same receptors. It contains no C-peptide. A pump can automate parts of insulin delivery, but the device does not make beta cells.</p>
+      <p class="refs"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6663870/">GLUT4 review</a><a href="https://pubmed.ncbi.nlm.nih.gov/17956305/">Liver physiology</a><a href="https://medlineplus.gov/ency/article/003701.htm">C-peptide</a></p>
+    </details>
+    <details class="fold"><summary>What changes before and after diagnosis?</summary>
+      <p><b>Stage 1</b> · Multiple persistent islet autoantibodies signal autoimmunity while glucose is still in the usual range. <b>Stage 2</b> · Glucose regulation changes before clinical diabetes. <b>Stage 3</b> · Glucose meets diabetes criteria. Symptoms may occur. Progression varies.</p>
+      <p>Autoantibodies are clues to the immune process. C-peptide indicates insulin secretion from living cells, including transplanted cells. Even after diagnosis, residual secretion can vary. A glucose monitor alone cannot tell you where insulin came from.</p>
+      <p class="refs"><a href="https://www.trialnet.org/t1d-facts">TrialNet stages</a><a href="https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes">NIDDK overview</a></p>
+    </details>
+  </section>
+  <section id="paths">
+    <h2>Three questions behind the research</h2>
+    <div class="paths">
+      <div><span>01</span><h3>Preserve</h3><p>Can we slow immune damage while beta cells remain? A delay matters. Once many cells are gone, calming the attack alone may leave too few.</p><a href="#protect">Read PROTECT ↓</a></div>
+      <div><span>02</span><h3>Replace</h3><p>Can new islets release enough insulin when glucose rises? Donor supplies are limited. Stem cells offer a potential source for more people.</p><a href="#zimislecel">Read zimislecel ↓</a></div>
+      <div><span>03</span><h3>Protect</h3><p>Can cells survive both the original autoimmunity and rejection of donor tissue? Long-term immune suppression carries risks, including serious infections.</p><a href="#up421">Read UP421 ↓</a></div>
+    </div>
+    <details class="fold"><summary>What about regeneration, immune tolerance and a pancreas transplant?</summary>
+      <p>Regeneration aims to restore the body’s own beta cells. Evidence for making these cells multiply comes largely from laboratory and animal work. Even a larger cell population would face renewed immune damage.</p>
+      <p>Researchers are studying whether the immune system can tolerate beta cells while still fighting infections. A physical barrier around a graft faces a different challenge. Oxygen and nutrients must get in, and insulin must get out.</p>
+      <p>A whole donor pancreas can restore insulin production in selected patients. That involves major surgery and anti-rejection treatment. The timeline below focuses on islets and immune therapy.</p>
+      <p class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/42963331/">Regeneration review</a><a href="https://pubmed.ncbi.nlm.nih.gov/42058193/">Immunity review</a><a href="https://pubmed.ncbi.nlm.nih.gov/36538619/">Pancreas and islet outcomes</a><a href="https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments/pancreatic-islet-transplantation">NIDDK transplants</a></p>
+    </details>
+  </section>
+  <section id="evidence">
+    <div class="section-head"><span class="kicker">Human evidence</span><span>Reviewed 13 Dec 2026</span></div>
+    <h2>How far have we come?</h2>
+    <p>A broadly available, durable cure remains unproven. Here are two results that are easy to conflate. <strong>They come from different studies.</strong></p>
+    <div class="contrast">
+      <div><a href="#zimislecel">Zimislecel ↘</a><strong>10 of 12</strong>Full-dose recipients off insulin on day 365. All took immune-suppressing drugs.</div>
+      <div><a href="#up421">UP421 ↘</a><strong>1 person</strong>Insulin production through 14 months without those drugs. Insulin independence remains unproven.</div>
+    </div>
+    <p>We still need the same people to show sustained insulin independence, safe glucose levels, freedom from severe lows and acceptable risks without chronic immune suppression. Can it last for years and reach many people?</p>
+    <div class="chart">
+      <h3>How long did insulin independence last?</h3>
+      <p>After donor-islet transplantation in Edmonton, the estimated share off insulin declined over time. These data cover an older cohort of 255 adults, separate from both reports above.</p>
+      @@CHART@@
+      <p class="note">Point estimates with 95% confidence intervals. Follow-up varied by person. <a href="#alberta">See cohort and methods ↓</a></p>
+    </div>
+    <h3 id="timeline">Selected milestones and setbacks</h3>
+    <p class="note">Expand a study for its population, risks and sources. Years mark reports or decisions. Different populations, time windows and endpoints preclude a simple ranking.</p>
+    <div class="filters" role="group" aria-label="Filter study timeline" hidden>
+      <button data-filter="All" aria-pressed="true">All</button><button data-filter="Preserve">Preserve</button><button data-filter="Replace">Replace</button><button data-filter="Protect">Protect</button><span role="status" id="shown"></span>
+    </div>
+    <div class="studies">@@STUDIES@@</div>
+    <details class="fold"><summary>How to read a claim about a cure</summary>
+      <p><b>Function</b> · Can the cells release insulin in response to food? <b>Daily benefit</b> · What happened to severe lows, time in range and A1C? <b>Independence</b> · Did the person stop using insulin, and for how long? <b>Burden</b> · What procedures, drugs, harms and costs remain?</p>
+      <p>Check the denominator and missing follow-up. A one-person report can show possibility. It cannot estimate what fraction of people will benefit. Look for a comparison group, independent replication and several years of follow-up.</p>
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/29528967/">Igls consensus on beta-cell replacement outcomes ↗</a></p>
+    </details>
+  </section>
+  <section id="contribute">
+    <span class="kicker">Open research project</span>
+    <h2>Help make trial results comparable</h2>
+    <p><strong>First question</strong> &nbsp; How often do studies show insulin production, sustained independence and freedom from immune drugs in the same participants?</p>
+    <div class="example">
+      <h3>Start with one discrepancy</h3>
+      <p>The <a href="https://pubmed.ncbi.nlm.nih.gov/40544428/">2025 zimislecel paper</a> reports who was off insulin <strong>on day 365 after infusion</strong>. The <a href="https://clinicaltrials.gov/study/NCT04786262">September 2026 registry</a> asks about independence with no severe lows <strong>one year after independence begins</strong> in parts B and C.</p>
+      <p>Imagine someone stops using insulin on day 300 and is still off on day 365. That gives us 65 days of observation off insulin. We need follow-up to day 665 to assess a full year. Trial versions and analysis populations can change. Compare the protocol history before interpreting the difference.</p>
+    </div>
+    <ol>
+      <li><b>Reproduce the check.</b> Run <code>python3 registry.py</code> in the <a href="https://github.com/masonearl/type-1-diabetes-cure-research">public repository</a>. It compares six public records against a dated snapshot and flags changes for review.</li>
+      <li><b>Add one paper.</b> Record the exact start of follow-up, who was counted, medication burden and harms. Mark missing outcomes as unknown. Link later reports on the same people.</li>
+      <li><b>Ask for a second read.</b> Have a clinician or researcher check each definition. Ask people living with T1D which burdens are missing. Use published, aggregate evidence only.</li>
+    </ol>
+    <p>To explore participation, <a href="https://www.breakthrought1d.org/clinical-trials/">Breakthrough T1D</a> offers a trial finder and education volunteers. Eligibility varies. Discuss study commitments and risks with a diabetes care team.</p>
+  </section>
+  <div class="endnote">Educational review of selected studies and US decisions. This is not a systematic review or a treatment guide. Never use this illustration to change or stop insulin.</div>
+</div>

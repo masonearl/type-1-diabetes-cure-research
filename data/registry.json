@@ -1,0 +1,77 @@
+{
+  "NCT01030861": {
+    "updated": "2020-08-05",
+    "status": "COMPLETED",
+    "enrollment": {
+      "count": 76,
+      "type": "ACTUAL"
+    },
+    "registry_results": true,
+    "primary_outcome_sha256": [
+      "9f58e1c5c03de2c66811f7f13813f5663b50a47de686017c708535a3744066c9"
+    ]
+  },
+  "NCT02411253": {
+    "updated": "2023-08-14",
+    "status": "COMPLETED",
+    "enrollment": {
+      "count": 141,
+      "type": "ACTUAL"
+    },
+    "registry_results": false,
+    "primary_outcome_sha256": [
+      "ccb519bcbd8a2bbcd3619536de56031f406791a5b792b55f02f82c1ba353eb00"
+    ]
+  },
+  "NCT03875729": {
+    "updated": "2024-04-24",
+    "status": "COMPLETED",
+    "enrollment": {
+      "count": 328,
+      "type": "ACTUAL"
+    },
+    "registry_results": true,
+    "primary_outcome_sha256": [
+      "c4105156c51f470b5ef56c52add94875034552f55217fa9e02bf148d3e1e5556"
+    ]
+  },
+  "NCT04786262": {
+    "updated": "2026-09-01",
+    "status": "RECRUITING",
+    "enrollment": {
+      "count": 57,
+      "type": "ESTIMATED"
+    },
+    "registry_results": false,
+    "primary_outcome_sha256": [
+      "fb71473df4585cb4530977bf7ec6bfcdcf1d6db7ce0f348c20e4d05605a8b625",
+      "0848afecd0d866b940883c794e5dfa6f1a589a81d5cd100a29c093904e1870f9",
+      "8868b158989056326dfb8bcdd99bce8f05825f5ea2097a01ca88eb7f848b8cee"
+    ]
+  },
+  "NCT05791201": {
+    "updated": "2026-10-09",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "enrollment": {
+      "count": 7,
+      "type": "ACTUAL"
+    },
+    "registry_results": false,
+    "primary_outcome_sha256": [
+      "91798873ff58a500a54d70cae8ab6749e9fbbfdac01a4d6d550cfa22162771f2",
+      "d6f03f3f414eb27df50ce6add148f45b0ce0e0e953c6ff21fe2cdc7019477a6b"
+    ]
+  },
+  "NCT06239636": {
+    "updated": "2026-12-04",
+    "status": "ACTIVE_NOT_RECRUITING",
+    "enrollment": {
+      "count": 1,
+      "type": "ACTUAL"
+    },
+    "registry_results": false,
+    "primary_outcome_sha256": [
+      "2674369ebb6275bda51b8a5eb555f74a661d1dfdf92b99d365ce45a6db1daffd"
+    ]
+  }
+}

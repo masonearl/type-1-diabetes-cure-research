@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 326" width="740" height="326">
+    <title>Estimated insulin independence after donor islet transplantation, Edmonton cohort</title>
+    <rect width="740" height="326" fill="#142326" rx="10"/>
+    <g font-family="system-ui,sans-serif" fill="#f3f6ee" font-size="16">
+    <text x="26" y="38" font-size="22" font-weight="600">How long did insulin independence last?</text>
+    <text x="26" y="64" fill="#c0cfca">255 adults in Edmonton · donor islets · estimates with 95% confidence intervals</text>
+<path d="M118.0 103v169" stroke="#42595a"/><text x="118.0" y="95" fill="#bdcecb" font-size="13" text-anchor="middle">0%</text>
+<path d="M223.0 103v169" stroke="#42595a"/><text x="223.0" y="95" fill="#bdcecb" font-size="13" text-anchor="middle">25%</text>
+<path d="M328.0 103v169" stroke="#42595a"/><text x="328.0" y="95" fill="#bdcecb" font-size="13" text-anchor="middle">50%</text>
+<path d="M433.0 103v169" stroke="#42595a"/><text x="433.0" y="95" fill="#bdcecb" font-size="13" text-anchor="middle">75%</text>
+<path d="M538.0 103v169" stroke="#42595a"/><text x="538.0" y="95" fill="#bdcecb" font-size="13" text-anchor="middle">100%</text>
+<text x="26" y="124">Year 1</text>
+        <path d="M344.8 119H399.40000000000003" stroke="#79e1c8" stroke-width="3"/>
+        <circle cx="374.2" cy="119" r="6" fill="#79e1c8"/>
+        <text x="573" y="124">61%   (54–67%)</text>
+<text x="26" y="159">Year 5</text>
+        <path d="M223.0 154H281.8" stroke="#79e1c8" stroke-width="3"/>
+        <circle cx="252.4" cy="154" r="6" fill="#79e1c8"/>
+        <text x="573" y="159">32%   (25–39%)</text>
+<text x="26" y="194">Year 10</text>
+        <path d="M176.8 189H231.4" stroke="#79e1c8" stroke-width="3"/>
+        <circle cx="202.0" cy="189" r="6" fill="#79e1c8"/>
+        <text x="573" y="194">20%   (14–27%)</text>
+<text x="26" y="229">Year 15</text>
+        <path d="M143.2 224H193.60000000000002" stroke="#79e1c8" stroke-width="3"/>
+        <circle cx="164.2" cy="224" r="6" fill="#79e1c8"/>
+        <text x="573" y="229">11%   (6–18%)</text>
+<text x="26" y="264">Year 20</text>
+        <path d="M126.4 259H189.4" stroke="#79e1c8" stroke-width="3"/>
+        <circle cx="151.6" cy="259" r="6" fill="#79e1c8"/>
+        <text x="573" y="264">8%   (2–17%)</text><text x="26" y="302" font-size="14" fill="#bdcecb">Marfil-Garza et al. (2022) · PMID 35588757 · Separate from stem cell trials.</text></g></svg>

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "edmonton", "year": 2000, "track": "Replace", "name": "Edmonton donor islets",
+    "design": "Case series", "population": "Seven adults with type 1 diabetes and severe lows or unstable glucose.",
+    "signal": "7 of 7 came off insulin", "window": "Median follow-up 11.9 months",
+    "result": "Donated islets could supply enough insulin in selected people. Follow-up ranged from 4.4 to 14.9 months.",
+    "limit": "Several donors were needed per recipient. The regimen still required immune suppression, with infection and other risks. Seven cases cannot establish long-term durability.",
+    "sources": [["Shapiro et al. · NEJM", "https://pubmed.ncbi.nlm.nih.gov/10911004/"]]
+  },
+  {
+    "id": "tn10", "year": 2019, "track": "Preserve", "name": "Teplizumab · TN-10",
+    "design": "Randomized trial", "population": "76 high-risk relatives with stage 2 disease. 44 received teplizumab and 32 received placebo.",
+    "signal": "48.4 vs 24.4 months", "window": "Median time to clinical diagnosis",
+    "result": "In the original analysis, the median time to stage 3 was about two years longer with teplizumab. This antibody changes T-cell activity. The FDA indication for delaying stage 3 covers people age 1 and older with stage 2 disease.",
+    "limit": "A group median cannot predict an individual delay. This trial did not test reversal of established disease. The FDA warns of potentially life-threatening viral reactivation.",
+    "trial": "NCT01030861",
+    "sources": [["Herold et al. · NEJM", "https://pubmed.ncbi.nlm.nih.gov/31180194/"], ["FDA · 2026 indications and risks", "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3"]]
+  },
+  {
+    "id": "alberta", "year": 2022, "track": "Replace", "name": "Alberta long-term follow-up",
+    "design": "Single-center cohort", "population": "255 adult donor-islet recipients treated in Edmonton from 1999 to 2019. Median follow-up was 7.4 years.",
+    "signal": "61% at year 1 → 32% at year 5", "window": "Estimated insulin independence",
+    "result": "Independence became less common with time. A graft can still release insulin after a person resumes injections. The chart shows the original Kaplan–Meier estimates and 95% confidence intervals.",
+    "limit": "These estimates account for unequal follow-up. They are not raw counts out of 255. Patients and immune regimens differed over time, and the study tracked harms including infections and cancers. Earlier Edmonton cases may overlap.",
+    "series": [[1,61,54,67],[5,32,25,39],[10,20,14,27],[15,11,6,18],[20,8,2,17]],
+    "sources": [["Marfil-Garza et al. · Lancet Diabetes & Endocrinology", "https://pubmed.ncbi.nlm.nih.gov/35588757/"]]
+  },
+  {
+    "id": "lantidra", "year": 2023, "track": "Replace", "name": "Lantidra · donor islets",
+    "design": "US approval", "population": "Two uncontrolled studies of 30 adults with impaired awareness of low glucose. Participants received one to three infusions.",
+    "signal": "21 of 30 off insulin ≥1 year", "window": "10 exceeded 5 years",
+    "result": "The FDA approved donor islets for a narrow group of adults who cannot approach target A1C because of repeated severe lows despite intensive management and education. Five people never achieved insulin independence.",
+    "limit": "Most experienced a serious adverse reaction related to the procedure or immune suppression. Stopping those drugs sometimes led to loss of graft function. A year continuously off insulin differs from being off insulin at one visit.",
+    "sources": [["FDA · approval and risks", "https://www.fda.gov/news-events/press-announcements/fda-approves-first-cellular-therapy-treat-patients-type-1-diabetes"], ["FDA · review", "https://www.fda.gov/media/170457/download"]]
+  },
+  {
+    "id": "protect", "year": 2023, "track": "Preserve", "name": "Teplizumab · PROTECT",
+    "design": "Randomized trial", "population": "328 young people recently diagnosed with stage 3 disease. 217 received teplizumab and 111 received placebo.",
+    "signal": "More C-peptide preserved", "window": "Week 78",
+    "result": "After a test meal the adjusted difference favored treatment by 0.13 pmol/mL (95% CI 0.09–0.17). In June 2026 the FDA granted accelerated approval to slow loss of insulin production in recently diagnosed 8–17-year-olds with stage 3 disease.",
+    "limit": "The key secondary outcomes, including insulin dose and time in range, showed no significant group differences. Clinical benefit needs confirmation. The FDA boxed warning includes serious viral reactivation.",
+    "trial": "NCT03875729",
+    "sources": [["Ramos et al. · NEJM", "https://pubmed.ncbi.nlm.nih.gov/37861217/"], ["FDA · accelerated approval", "https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3"]]
+  },
+  {
+    "id": "autologous", "year": 2024, "track": "Replace", "name": "Islets from a patient’s own cells",
+    "design": "One case", "population": "One participant in China with type 1 diabetes and a previous liver transplant.",
+    "signal": "Off insulin from day 75", "window": "Through the 1-year visit",
+    "result": "Islet cells made from the recipient’s own reprogrammed cells supplied enough insulin through follow-up. The team reported no transplant-related abnormalities at one year.",
+    "limit": "This person was already taking immune-suppressing drugs for a liver transplant. Using a person’s own cells may avoid donor mismatch but leaves the question of recurrent autoimmunity open. Rare harms need larger studies.",
+    "sources": [["Wang et al. · Cell", "https://pubmed.ncbi.nlm.nih.gov/39326417/"], ["Nature Medicine · prior transplant", "https://www.nature.com/articles/s41591-024-03394-9"]]
+  },
+  {
+    "id": "vx264", "year": 2025, "track": "Protect", "name": "VX-264 · cells inside a device",
+    "design": "Sponsor report", "population": "Phase 1/2 trial in people with type 1 diabetes. The sponsor did not give the Part B analysis denominator in this update.",
+    "signal": "Missed the C-peptide target", "window": "Day 90 · Part B",
+    "result": "A barrier aimed to protect cells while letting nutrients and insulin pass. The increase in peak C-peptide after a test meal fell short. Vertex stopped advancing this design.",
+    "limit": "The sponsor described tolerability as generally favorable. The announcement cannot establish long-term safety or explain why output was low. It tests one device, leaving other designs open.",
+    "trial": "NCT05791201",
+    "sources": [["Vertex · program update", "https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-program-updates-type-1-diabetes-portfolio"]]
+  },
+  {
+    "id": "zimislecel", "year": 2025, "track": "Replace", "name": "Zimislecel · stem cell–derived islets",
+    "design": "Interim phase 1/2", "population": "14 participants in the analysis, including 12 who received a full dose. All received systemic immunosuppression.",
+    "signal": "10 of 12 off insulin", "window": "Full-dose group · day 365",
+    "result": "All 14 had detectable C-peptide. All 12 full-dose recipients had no severe lows in the specified window and reached A1C below 7%. Insulin independence was a secondary outcome in this publication.",
+    "limit": "Small, uncontrolled interim analysis. Serious neutropenia occurred in three participants. Two deaths were reported, from cryptococcal meningitis and progression of a pre-existing neurologic condition. These events alone do not establish causality. The paper cannot tell us who will stay off insulin for five years.",
+    "trial": "NCT04786262",
+    "sources": [["Reichman et al. · NEJM", "https://pubmed.ncbi.nlm.nih.gov/40544428/"], ["Full paper · results and safety", "https://www.nejm.org/doi/full/10.1056/NEJMoa2506549"]]
+  },
+  {
+    "id": "up421", "year": 2026, "track": "Protect", "name": "UP421 · modified donor islets",
+    "design": "One case + follow-up", "population": "One person with long-standing type 1 diabetes, followed in both the 2025 report and the 2026 letter.",
+    "signal": "C-peptide without immune drugs", "window": "12 weeks → 14 months",
+    "result": "The transplanted cells produced insulin in response to glucose without systemic immunosuppression. The 14-month report extends observation in the same person. The early paper reported four adverse events, none serious.",
+    "limit": "This was a small graft to test survival and function. It did not establish insulin independence. One recipient cannot establish long-term safety, sufficient output at larger scale or whether this works across people.",
+    "trial": "NCT06239636",
+    "sources": [["Carlsson et al. · 12 weeks", "https://pubmed.ncbi.nlm.nih.gov/40757665/"], ["NEJM · follow-up letter", "https://pubmed.ncbi.nlm.nih.gov/42430558/"], ["Company disclosure · 14 months", "https://www.sec.gov/Archives/edgar/data/1770121/000119312526449791/sana-ex99_1.htm"]]
+  },
+  {
+    "id": "diabil", "year": 2026, "track": "Preserve", "name": "DIABIL-2 · immune regulation",
+    "design": "Randomized trial", "population": "141 people ages 6–35 with recent-onset disease, randomly assigned to two low-dose IL-2 regimens or placebo.",
+    "signal": "No significant preservation", "window": "C-peptide at 12 months",
+    "result": "Regulatory T cells, which help restrain immune responses, increased. The trial found no statistically significant advantage in the change in meal-stimulated C-peptide versus placebo.",
+    "limit": "A change in immune cells alone cannot demonstrate protection of beta cells. Nine participants in each pooled treatment and placebo group reported serious adverse events. One in each group was considered probably treatment-related.",
+    "trial": "NCT02411253",
+    "sources": [["DIABIL-2 · Lancet Diabetes & Endocrinology", "https://pubmed.ncbi.nlm.nih.gov/42822480/"]]
+  }
+]

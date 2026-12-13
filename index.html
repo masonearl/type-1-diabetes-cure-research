@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Type 1 diabetes cure research — mechanisms and human studies</title>
+<meta name="description" content="Explore beta cells, autoimmunity and transplant outcomes. Compare human type 1 diabetes studies and help check the evidence.">
+<style>body{margin:0 auto;background:#10191c;max-width:1020px;color-scheme:dark}</style>
+<style id="research-style">
+#t1 {
+  --ink:#f0f4ee; --muted:#b2c1c3; --teal:#79e1c8; --amber:#f6cd91;
+  --line:#354348; --panel:#19272b; --base:#10191c;
+  background:var(--base); color:var(--ink); font:16px/1.54 system-ui,sans-serif;
+  padding:clamp(16px,3vw,32px); border-radius:12px; overflow-wrap:anywhere;
+}
+#t1 *, #t1 *::before, #t1 *::after {box-sizing:border-box}
+#t1 [hidden]{display:none!important}
+#t1 [id]{scroll-margin-top:100px}
+#t1 .mast,#t1 .section-head,#t1 dl div,#t1 nav,#t1 .choices,#t1 .filters,#t1 .legend,#t1 .refs{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px}
+#t1 .mast,#t1 .section-head,#t1 dl div{justify-content:space-between}
+#t1 .mast,#t1 .section-head,#t1 .kicker,#t1 .paths span,#t1 .year,#t1 .tick{font:500 12px/1.45 ui-monospace,monospace;letter-spacing:.04em}
+#t1 .kicker,#t1 .paths span{color:var(--teal);text-transform:uppercase;letter-spacing:.09em}
+#t1 .kicker b{color:#738890;padding:0 .3em}
+#t1 .section-head,#t1 .mast{color:var(--muted)}
+#t1 .mast{padding-bottom:12px;border-bottom:1px solid var(--line)}
+#t1 h1,#t1 h2,#t1 h3{color:var(--ink);font-family:system-ui,sans-serif;font-weight:600;line-height:1.18;text-wrap:balance;letter-spacing:-.035em;margin:0 0 12px}
+#t1 h1{font-size:clamp(31px,4.8vw,48px);margin:20px 0 12px}
+#t1 h2{font-size:clamp(23px,3vw,30px);margin-top:6px}
+#t1 h3{font-size:20px;letter-spacing:-.02em}
+#t1 p,#t1 li{font:inherit;color:var(--muted);margin:0 0 12px}
+#t1 p.lede{font-size:clamp(16px,2vw,18px);max-width:78ch}
+#t1 strong,#t1 b{color:var(--ink);font-weight:600}
+#t1 a{color:var(--teal);text-underline-offset:.22em;text-decoration:underline;text-decoration-color:#49877a}
+#t1 a:hover{color:white;opacity:1;text-decoration-color:currentColor}
+#t1 :focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+#t1 nav{border-bottom:1px solid var(--line);padding:0 0 10px;gap:3px 22px}
+#t1 nav a,#t1 .refs a,#t1 .paths a,#t1 #related{font-size:14px;display:inline-block;padding:5px 0}
+#t1 section{margin:22px 0 0;padding:0}
+#t1 section+section{border-top:1px solid var(--line);padding-top:23px}
+#t1 .choices,#t1 .filters{gap:5px;margin:12px 0}
+#t1 button{font:500 14px/1.25 system-ui,sans-serif;border-radius:7px;min-height:38px;padding:8px 13px;color:#d5e0df;cursor:pointer;border:1px solid #42555a;background:var(--panel)}
+#t1 button:hover{border-color:var(--teal)}
+#t1 button[aria-pressed=true]{background:var(--teal);color:#0b2722;border-color:transparent}
+#t1 .lab,#t1 .contrast,#t1 .paths{display:grid;grid-template-columns:1fr 1fr}
+#t1 .lab,#t1 .contrast,#t1 .example,#t1 .chart{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#t1 .visual{background:#101f23;align-self:stretch;display:grid;align-content:center}
+#t1 svg{width:100%;height:auto;display:block;max-width:none;margin:0;font:500 15px system-ui,sans-serif}
+#t1 .legend{color:#f3a7a2;font:500 13px system-ui,sans-serif;justify-content:center;gap:6px 16px;padding:12px 6px}
+#t1 .legend span:nth-child(2){color:var(--teal)}
+#t1 .legend span:last-child{color:var(--amber)}
+#t1 .attack,#t1 .external,#t1 .shield{display:none}
+#t1:not([data-mode=usual]) .attack,#t1[data-mode=supply] .external,#t1[data-mode=goal] .shield{display:inline}
+#t1:is([data-mode=loss],[data-mode=supply]) .lost{opacity:.13}
+#t1:is([data-mode=loss],[data-mode=supply]) .release,#t1[data-mode=goal] .strike{display:none}
+#t1[data-mode=goal] .attack{opacity:.65}
+#t1 .explain,#t1 .contrast div,#t1 .chart,#t1 .example{padding:clamp(14px,2.4vw,22px)}
+#t1 .explain{display:flex;flex-direction:column;justify-content:center}
+#t1 .explain h3{margin:8px 0}
+#t1 .explain p,#t1 .paths p,#t1 .chart p,#t1 .contrast div{font-size:15px}
+#t1 dl{margin:0 0 6px}
+#t1 dl div{border-top:1px solid var(--line);padding:6px 0;gap:0 8px;font-size:14px}
+#t1 dt,#t1 .contrast div{color:var(--muted)}
+#t1 dd{margin:0;color:var(--amber)}
+#t1 .note,#t1 .endnote,#t1 #shown{font-size:13px;line-height:1.5;color:var(--muted);margin:10px 0}
+#t1 .endnote{margin:20px 0 0;border-top:1px solid var(--line);padding-top:15px}
+#t1 details{border-top:1px solid var(--line);padding:0;margin:0}
+#t1 summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--ink);font-size:15px;font-weight:550;line-height:1.4;padding:12px 0}
+#t1 summary::-webkit-details-marker{display:none}
+#t1 summary::after{content:'+';color:var(--teal);font-size:19px}
+#t1 details[open]>summary::after{content:'−'}
+#t1 summary:hover,#t1 details[open]>summary{color:var(--teal)}
+#t1 .fold p,#t1 .body p{font-size:15px}
+#t1 .paths{grid-template-columns:repeat(3,1fr);gap:22px;margin:18px 0}
+#t1 .paths h3{margin:5px 0 8px}
+#t1 .paths p,#t1 .example p:last-child{margin-bottom:2px}
+#t1 .contrast{margin:16px 0}
+#t1 .contrast div+div{border-left:1px solid var(--line)}
+#t1 .contrast strong{display:block;font:550 32px/1.4 system-ui,sans-serif;color:var(--amber);letter-spacing:-.035em}
+#t1 .chart,#t1 .example{margin:18px 0}
+#t1 .chart .note{margin-bottom:0;font-size:13px}
+#t1 .plot{display:grid;gap:6px;font-variant-numeric:tabular-nums}
+#t1 .plot>div{display:grid;grid-template-columns:57px minmax(70px,1fr) 118px;align-items:center;gap:12px;font-size:14px}
+#t1 .plot em{font-style:normal;color:var(--muted)}
+#t1 .axis{display:flex;justify-content:space-between;color:var(--muted)}
+#t1 .scale{height:22px;position:relative;border-inline:1px solid #587075;background:repeating-linear-gradient(to right,#38494e 0 1px,transparent 1px 25%)}
+#t1 .scale i{display:block;position:absolute;top:10px;height:2px;background:var(--teal);width:var(--width);left:var(--start)}
+#t1 .scale b{display:block;position:absolute;top:6px;background:var(--teal);border-radius:50%;height:10px;width:10px;left:var(--point);transform:translateX(-50%)}
+#t1 .filters{margin-bottom:10px}
+#t1 #shown{margin:0 0 0 auto}
+#t1 .studies summary{display:grid;grid-template-columns:48px 1fr 1fr 18px;gap:12px}
+#t1 .studies small{display:block;font-size:13px;color:var(--muted);font-weight:400;margin-top:3px}
+#t1 .studies .finding,#t1 .year{color:var(--amber)}
+#t1 .body{margin:0 8px 18px 59px;border-left:2px solid #3b7368;padding:0 0 0 15px}
+#t1 .refs{gap:0 16px}
+#t1 ol{padding:0 0 0 23px;margin:14px 0}
+#t1 li::marker{color:var(--teal)}
+#t1 code{background:#253638;padding:.1em .3em;border-radius:3px;font-size:.94em;color:#dbefe9}
+@media(max-width:740px){
+  #t1 .lab,#t1 .paths{grid-template-columns:1fr}
+  #t1 .visual svg{max-width:435px;margin:auto}
+  #t1 .paths{gap:12px;margin:10px 0}
+  #t1 .paths h3{display:inline-block;margin:0 0 5px 7px}
+  #t1 .studies summary{grid-template-columns:41px 1fr 15px;gap:5px 7px}
+  #t1 .studies .finding{grid-column:2}
+  #t1 .studies summary::after{grid-row:1;grid-column:3}
+  #t1 .body{margin-left:0}
+  #t1 .plot>div{grid-template-columns:45px minmax(55px,1fr) 95px;gap:6px;font-size:12px}
+  #t1 .tick{font-size:10px;letter-spacing:0}
+  #t1 .filters button,#t1 .choices button{font-size:13px;padding:8px}
+  #t1 .legend{font-size:12px;gap:8px}
+  #t1 .mast,#t1 .section-head,#t1 .kicker{font-size:11px}
+}
+@media(max-width:490px){
+  #t1 .contrast{grid-template-columns:1fr}
+  #t1 .contrast div+div{border-left:0;border-top:1px solid var(--line)}
+  #t1 #shown{margin:0}
+  #t1 nav{gap:3px 12px}
+  #t1 nav a{font-size:13px}
+  #t1 .chart{padding:12px 9px}
+}
+</style>
+</head><body><main>
+<div id="t1" data-mode="usual">
+  <div class="mast">
+    <span class="kicker">Type 1 diabetes <b> / </b> Research notes</span>
+    <a href="https://github.com/masonearl/type-1-diabetes-cure-research">Data &amp; code ↗</a>
+  </div>
+  <h1>What would a cure have to fix?</h1>
+  <p class="lede">Beta cells sense rising glucose and release insulin. In type 1 diabetes, immune cells attack them. A lasting solution needs <strong>enough working cells</strong> and <strong>a way to keep them working safely.</strong></p>
+  <nav aria-label="Research sections">
+    <a href="#mechanism">01 &nbsp; Mechanism</a><a href="#evidence">02 &nbsp; Human studies</a><a href="#contribute">03 &nbsp; Contribute</a>
+  </nav>
+  <section id="mechanism">
+    <h2>Follow the signal after a meal</h2>
+    <div class="choices" role="group" aria-label="Compare mechanisms" hidden>
+      <button data-mode="usual" aria-pressed="true">Usual response</button>
+      <button data-mode="loss">Type 1</button>
+      <button data-mode="supply">Supplied insulin</button>
+      <button data-mode="graft">New cells</button>
+      <button data-mode="goal">Protected cells</button>
+    </div>
+    <div class="lab">
+      <div class="visual">
+        <svg viewBox="0 0 440 308" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="islet-caption">
+ <title id="islet-caption">A cluster of beta cells releases insulin and C-peptide into a blood vessel after glucose rises.</title>
+ <defs>
+  <radialGradient id="tissue"><stop stop-color="#254744"/><stop offset="1" stop-color="#101f23"/></radialGradient>
+  <radialGradient id="beta" cx=".33" cy=".2"><stop stop-color="#f9e3a7"/><stop offset=".58" stop-color="#d99156"/><stop offset="1" stop-color="#90502c"/></radialGradient>
+  <radialGradient id="nucleus" cx=".28" cy=".23"><stop stop-color="#925970"/><stop offset="1" stop-color="#4e2a3c"/></radialGradient>
+  <radialGradient id="immune" cx=".34" cy=".26"><stop stop-color="#c8dcff"/><stop offset="1" stop-color="#6968ac"/></radialGradient>
+  <linearGradient id="vessel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#342930"/><stop offset=".42" stop-color="#502f38"/><stop offset="1" stop-color="#292731"/></linearGradient>
+  <pattern id="dust" width="39" height="37" patternUnits="userSpaceOnUse"><circle cx="6" cy="17" r=".8" fill="#719392"/><circle cx="28" cy="32" r="1" fill="#568589"/></pattern>
+  <g id="cell">
+   <path d="M-21-8Q-12-27 5-22Q22-18 23-1Q22 16 7 22Q-13 25-21 9Q-25 3-21-8Z" fill="url(#beta)" stroke="#ffe2a8" stroke-width="1.2"/>
+   <path d="M-13-13Q-6-20 4-18" fill="none" stroke="#fff6df" stroke-linecap="round" stroke-width="2"/>
+   <ellipse cx="3" cy="2" rx="10" ry="11.5" fill="url(#nucleus)" stroke="#f2c28f"/>
+   <circle cx="5" cy="5" r="3" fill="#3c2433"/>
+   <path d="M-17 4h1m2 6h1m2 3h1m8 3h1m15-23h1m-21-5h1m6-3h1m10 24h1" stroke="#75383a" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <g id="tc">
+    <path d="M-20-18L-15-24-8-23-1-29 6-25 16-24 18-18 27-14 25-5 30 1 24 10 23 17 15 20 10 27 2 25-6 29-12 23-19 23-21 16-28 11-26 3-30-5-24-10Z" fill="url(#immune)" stroke="#cbcdff"/>
+    <path d="M-15-9Q-7-22 6-16Q23-11 16 6Q11 20-2 15Q-20 11-15-9" fill="#514a89" stroke="#b8b9e9" stroke-width="2"/>
+    <path d="M-10-8Q-2-16 6-9M10 6Q7 13-2 11" stroke="#8071b9" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="blood"><ellipse rx="18" ry="10" fill="#a35355" stroke="#da8680"/><ellipse rx="11" ry="5" fill="#733740"/><path d="M-13-4Q-6-9 6-7" stroke="#efae9e" fill="none" stroke-width="1.6"/></g>
+  <g id="pair"><path d="M0-5L5 4H-5Z" fill="#73f1d7"/><circle cx="11" cy="1" r="3.5" fill="#ffe3a7"/></g>
+ </defs>
+ <rect width="440" height="308" fill="url(#tissue)"/><rect width="440" height="308" fill="url(#dust)" opacity=".4"/>
+ <g opacity=".35" stroke="#678983" fill="#2a4947">
+  <path d="M0 0H54Q48 44 16 57L0 49M0 59Q39 54 48 87T0 130M440 0H367Q358 40 401 45T440 60M440 139Q407 112 385 129T360 188L440 192"/>
+  <path d="M43 130Q105 102 127 161Q128 198 84 202L0 190V157Z"/>
+ </g>
+ <path d="M-8 209Q52 191 126 208T261 208T448 203V315H-8Z" fill="url(#vessel)"/>
+ <path d="M-8 209Q52 191 126 208T261 208T448 203" stroke="#9e605b" stroke-width="5" fill="none" stroke-dasharray="73 3" stroke-linecap="round"/>
+ <use href="#blood" transform="translate(31 247) rotate(-13)"/><use href="#blood" transform="translate(134 267) rotate(23)"/><use href="#blood" transform="translate(301 245) rotate(-21)"/><use href="#blood" transform="translate(411 262) rotate(-5)"/>
+ <path d="M39 223h9l5 8-5 8h-9l-5-8ZM105 246h9l5 8-5 8h-9l-5-8ZM339 227h9l5 8-5 8h-9l-5-8Z" fill="none" stroke="#f09a95" stroke-width="2.8"/>
+ <g class="islet">
+  <path d="M129 113Q144 44 226 43Q295 40 309 120Q310 178 240 192Q127 196 129 113Z" fill="#304040" stroke="#90aaa0" stroke-dasharray="2 4"/>
+  <g class="lost">
+   <use href="#cell" transform="translate(184 78) rotate(-42)"/><use href="#cell" transform="translate(226 68) rotate(34)"/>
+   <use href="#cell" transform="translate(265 83) rotate(90)"/><use href="#cell" transform="translate(157 115) rotate(150)"/>
+   <use href="#cell" transform="translate(201 117) rotate(-10)"/><use href="#cell" transform="translate(247 121) rotate(80)"/>
+   <use href="#cell" transform="translate(284 129) rotate(-21)"/><use href="#cell" transform="translate(178 154) rotate(201)"/>
+   <use href="#cell" transform="translate(258 163) rotate(50) scale(.9)"/>
+  </g>
+  <use href="#cell" transform="translate(218 161) rotate(-42)"/>
+ </g>
+ <g class="attack">
+  <use href="#tc" transform="translate(116 85) rotate(-10)"/><use href="#tc" transform="translate(314 66) scale(.77)"/>
+  <path class="strike" d="M145 86l12-1m-12 10 10 5m136-22-10 5M138 104l7 8" stroke="#fab0ab" stroke-width="3" stroke-linecap="round"/>
+  <path d="M40 57H81L96 67" stroke="#cbc7fc" fill="none"/>
+  <text x="24" y="46" fill="#dbd7ff">T cell</text>
+ </g>
+ <g class="shield"><ellipse cx="219" cy="119" rx="100" ry="85" fill="none" stroke="#6de8cb" stroke-width="3" stroke-dasharray="5 4"/></g>
+ <g class="release">
+  <use href="#pair" x="213" y="197"/><use href="#pair" x="233" y="225"/><use href="#pair" x="186" y="236"/>
+  <use href="#pair" x="249" y="259"/><use href="#pair" x="208" y="272"/><use href="#pair" x="369" y="253"/>
+ </g>
+ <g class="external">
+  <path d="M141 229l6 10h-12ZM185 254l6 10h-12ZM217 227l6 10h-12ZM238 263l6 10h-12ZM365 255l6 10h-12Z" fill="#73f1d7"/>
+ </g>
+ <g fill="#f8e6c2">
+  <path d="M212 31h65" stroke="#f8e6c2"/>
+  <text id="beta-label" x="222" y="23" text-anchor="middle">Beta cells</text>
+  <path d="M245 158L311 152H421" stroke="#e0ceae" fill="none"/>
+  <text x="418" y="143" text-anchor="end" id="state-label">Islet</text>
+  <text x="20" y="293" fill="#f5cdc7">Blood vessel →</text>
+  <text id="vessel-label" x="420" y="293" text-anchor="end">Insulin + C-peptide</text>
+ </g>
+</svg>
+        <div class="legend"><span>⬡ Glucose</span><span>▲ Insulin</span><span>● C-peptide</span></div>
+      </div>
+      <div class="explain" aria-live="polite" aria-atomic="true">
+        <span class="kicker" id="step">01 / 05 · Feedback</span>
+        <h3 id="state-title">The signal adjusts itself</h3>
+        <p id="state-copy">A meal raises blood glucose. Beta cells in clusters called islets release insulin along with C-peptide. As glucose falls, the signal eases.</p>
+        <dl>
+          <div><dt>Insulin source</dt><dd id="source">Your beta cells</dd></div>
+          <div><dt>C-peptide</dt><dd id="peptide">Rises with a meal</dd></div>
+          <div><dt>Immune attack</dt><dd id="risk">Absent in this example</dd></div>
+        </dl>
+        <a id="related" href="#paths">Explore the three research paths ↓</a>
+      </div>
+    </div>
+    <p class="note">Conceptual view. Shapes and counts are symbolic. Donor cells are shown together for comparison, regardless of transplant site. This model cannot predict glucose, dosing or personal outcomes.</p>
+    <noscript><p>In type 1, beta-cell loss weakens the feedback loop. Supplied insulin acts on tissues without producing C-peptide. New cells could respond to meals again, but immune protection remains a challenge.</p></noscript>
+    <details class="fold"><summary>How does insulin change blood glucose?</summary>
+      <p>Muscle and fat cells move more GLUT4 transporters to their surface, which lets more glucose enter. Insulin also tells the liver to release less glucose. Both effects help glucose fall. Other tissues can take up glucose without this signal.</p>
+      <p>Supplied insulin acts through the same receptors. It contains no C-peptide. A pump can automate parts of insulin delivery, but the device does not make beta cells.</p>
+      <p class="refs"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6663870/">GLUT4 review</a><a href="https://pubmed.ncbi.nlm.nih.gov/17956305/">Liver physiology</a><a href="https://medlineplus.gov/ency/article/003701.htm">C-peptide</a></p>
+    </details>
+    <details class="fold"><summary>What changes before and after diagnosis?</summary>
+      <p><b>Stage 1</b> · Multiple persistent islet autoantibodies signal autoimmunity while glucose is still in the usual range. <b>Stage 2</b> · Glucose regulation changes before clinical diabetes. <b>Stage 3</b> · Glucose meets diabetes criteria. Symptoms may occur. Progression varies.</p>
+      <p>Autoantibodies are clues to the immune process. C-peptide indicates insulin secretion from living cells, including transplanted cells. Even after diagnosis, residual secretion can vary. A glucose monitor alone cannot tell you where insulin came from.</p>
+      <p class="refs"><a href="https://www.trialnet.org/t1d-facts">TrialNet stages</a><a href="https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes">NIDDK overview</a></p>
+    </details>
+  </section>
+  <section id="paths">
+    <h2>Three questions behind the research</h2>
+    <div class="paths">
+      <div><span>01</span><h3>Preserve</h3><p>Can we slow immune damage while beta cells remain? A delay matters. Once many cells are gone, calming the attack alone may leave too few.</p><a href="#protect">Read PROTECT ↓</a></div>
+      <div><span>02</span><h3>Replace</h3><p>Can new islets release enough insulin when glucose rises? Donor supplies are limited. Stem cells offer a potential source for more people.</p><a href="#zimislecel">Read zimislecel ↓</a></div>
+      <div><span>03</span><h3>Protect</h3><p>Can cells survive both the original autoimmunity and rejection of donor tissue? Long-term immune suppression carries risks, including serious infections.</p><a href="#up421">Read UP421 ↓</a></div>
+    </div>
+    <details class="fold"><summary>What about regeneration, immune tolerance and a pancreas transplant?</summary>
+      <p>Regeneration aims to restore the body’s own beta cells. Evidence for making these cells multiply comes largely from laboratory and animal work. Even a larger cell population would face renewed immune damage.</p>
+      <p>Researchers are studying whether the immune system can tolerate beta cells while still fighting infections. A physical barrier around a graft faces a different challenge. Oxygen and nutrients must get in, and insulin must get out.</p>
+      <p>A whole donor pancreas can restore insulin production in selected patients. That involves major surgery and anti-rejection treatment. The timeline below focuses on islets and immune therapy.</p>
+      <p class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/42963331/">Regeneration review</a><a href="https://pubmed.ncbi.nlm.nih.gov/42058193/">Immunity review</a><a href="https://pubmed.ncbi.nlm.nih.gov/36538619/">Pancreas and islet outcomes</a><a href="https://www.niddk.nih.gov/health-information/diabetes/overview/insulin-medicines-treatments/pancreatic-islet-transplantation">NIDDK transplants</a></p>
+    </details>
+  </section>
+  <section id="evidence">
+    <div class="section-head"><span class="kicker">Human evidence</span><span>Reviewed 13 Dec 2026</span></div>
+    <h2>How far have we come?</h2>
+    <p>A broadly available, durable cure remains unproven. Here are two results that are easy to conflate. <strong>They come from different studies.</strong></p>
+    <div class="contrast">
+      <div><a href="#zimislecel">Zimislecel ↘</a><strong>10 of 12</strong>Full-dose recipients off insulin on day 365. All took immune-suppressing drugs.</div>
+      <div><a href="#up421">UP421 ↘</a><strong>1 person</strong>Insulin production through 14 months without those drugs. Insulin independence remains unproven.</div>
+    </div>
+    <p>We still need the same people to show sustained insulin independence, safe glucose levels, freedom from severe lows and acceptable risks without chronic immune suppression. Can it last for years and reach many people?</p>
+    <div class="chart">
+      <h3>How long did insulin independence last?</h3>
+      <p>After donor-islet transplantation in Edmonton, the estimated share off insulin declined over time. These data cover an older cohort of 255 adults, separate from both reports above.</p>
+      <div class="plot"><div><span></span><span class="axis tick"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></span></div>
+<div><span>Yr 1</span>
+          <span class="scale" aria-hidden="true" style="--start:54%;--width:13%;--point:61%"><i></i><b></b></span>
+          <span><b>61%</b> <em>(54–67%)</em></span></div>
+<div><span>Yr 5</span>
+          <span class="scale" aria-hidden="true" style="--start:25%;--width:14%;--point:32%"><i></i><b></b></span>
+          <span><b>32%</b> <em>(25–39%)</em></span></div>
+<div><span>Yr 10</span>
+          <span class="scale" aria-hidden="true" style="--start:14%;--width:13%;--point:20%"><i></i><b></b></span>
+          <span><b>20%</b> <em>(14–27%)</em></span></div>
+<div><span>Yr 15</span>
+          <span class="scale" aria-hidden="true" style="--start:6%;--width:12%;--point:11%"><i></i><b></b></span>
+          <span><b>11%</b> <em>(6–18%)</em></span></div>
+<div><span>Yr 20</span>
+          <span class="scale" aria-hidden="true" style="--start:2%;--width:15%;--point:8%"><i></i><b></b></span>
+          <span><b>8%</b> <em>(2–17%)</em></span></div></div>
+      <p class="note">Point estimates with 95% confidence intervals. Follow-up varied by person. <a href="#alberta">See cohort and methods ↓</a></p>
+    </div>
+    <h3 id="timeline">Selected milestones and setbacks</h3>
+    <p class="note">Expand a study for its population, risks and sources. Years mark reports or decisions. Different populations, time windows and endpoints preclude a simple ranking.</p>
+    <div class="filters" role="group" aria-label="Filter study timeline" hidden>
+      <button data-filter="All" aria-pressed="true">All</button><button data-filter="Preserve">Preserve</button><button data-filter="Replace">Replace</button><button data-filter="Protect">Protect</button><span role="status" id="shown"></span>
+    </div>
+    <div class="studies">
+    <details id="edmonton" data-track="Replace">
+      <summary><span class="year">2000</span>
+        <span>Edmonton donor islets<small>Replace · Case series</small></span>
+        <span class="finding">7 of 7 came off insulin<small>Median follow-up 11.9 months</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · Seven adults with type 1 diabetes and severe lows or unstable glucose.</p>
+        <p><b>Finding</b> · Donated islets could supply enough insulin in selected people. Follow-up ranged from 4.4 to 14.9 months.</p>
+        <p><b>Limits and risks</b> · Several donors were needed per recipient. The regimen still required immune suppression, with infection and other risks. Seven cases cannot establish long-term durability.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/10911004/">Shapiro et al. · NEJM ↗</a></div>
+      </div>
+    </details>
+    <details id="tn10" data-track="Preserve">
+      <summary><span class="year">2019</span>
+        <span>Teplizumab · TN-10<small>Preserve · Randomized trial</small></span>
+        <span class="finding">48.4 vs 24.4 months<small>Median time to clinical diagnosis</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · 76 high-risk relatives with stage 2 disease. 44 received teplizumab and 32 received placebo.</p>
+        <p><b>Finding</b> · In the original analysis, the median time to stage 3 was about two years longer with teplizumab. This antibody changes T-cell activity. The FDA indication for delaying stage 3 covers people age 1 and older with stage 2 disease.</p>
+        <p><b>Limits and risks</b> · A group median cannot predict an individual delay. This trial did not test reversal of established disease. The FDA warns of potentially life-threatening viral reactivation.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/31180194/">Herold et al. · NEJM ↗</a> <a href="https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3">FDA · 2026 indications and risks ↗</a> <a href="https://clinicaltrials.gov/study/NCT01030861">NCT01030861 ↗</a></div>
+      </div>
+    </details>
+    <details id="alberta" data-track="Replace">
+      <summary><span class="year">2022</span>
+        <span>Alberta long-term follow-up<small>Replace · Single-center cohort</small></span>
+        <span class="finding">61% at year 1 → 32% at year 5<small>Estimated insulin independence</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · 255 adult donor-islet recipients treated in Edmonton from 1999 to 2019. Median follow-up was 7.4 years.</p>
+        <p><b>Finding</b> · Independence became less common with time. A graft can still release insulin after a person resumes injections. The chart shows the original Kaplan–Meier estimates and 95% confidence intervals.</p>
+        <p><b>Limits and risks</b> · These estimates account for unequal follow-up. They are not raw counts out of 255. Patients and immune regimens differed over time, and the study tracked harms including infections and cancers. Earlier Edmonton cases may overlap.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/35588757/">Marfil-Garza et al. · Lancet Diabetes &amp; Endocrinology ↗</a></div>
+      </div>
+    </details>
+    <details id="lantidra" data-track="Replace">
+      <summary><span class="year">2023</span>
+        <span>Lantidra · donor islets<small>Replace · US approval</small></span>
+        <span class="finding">21 of 30 off insulin ≥1 year<small>10 exceeded 5 years</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · Two uncontrolled studies of 30 adults with impaired awareness of low glucose. Participants received one to three infusions.</p>
+        <p><b>Finding</b> · The FDA approved donor islets for a narrow group of adults who cannot approach target A1C because of repeated severe lows despite intensive management and education. Five people never achieved insulin independence.</p>
+        <p><b>Limits and risks</b> · Most experienced a serious adverse reaction related to the procedure or immune suppression. Stopping those drugs sometimes led to loss of graft function. A year continuously off insulin differs from being off insulin at one visit.</p>
+        <div class="refs"><a href="https://www.fda.gov/news-events/press-announcements/fda-approves-first-cellular-therapy-treat-patients-type-1-diabetes">FDA · approval and risks ↗</a> <a href="https://www.fda.gov/media/170457/download">FDA · review ↗</a></div>
+      </div>
+    </details>
+    <details id="protect" data-track="Preserve">
+      <summary><span class="year">2023</span>
+        <span>Teplizumab · PROTECT<small>Preserve · Randomized trial</small></span>
+        <span class="finding">More C-peptide preserved<small>Week 78</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · 328 young people recently diagnosed with stage 3 disease. 217 received teplizumab and 111 received placebo.</p>
+        <p><b>Finding</b> · After a test meal the adjusted difference favored treatment by 0.13 pmol/mL (95% CI 0.09–0.17). In June 2026 the FDA granted accelerated approval to slow loss of insulin production in recently diagnosed 8–17-year-olds with stage 3 disease.</p>
+        <p><b>Limits and risks</b> · The key secondary outcomes, including insulin dose and time in range, showed no significant group differences. Clinical benefit needs confirmation. The FDA boxed warning includes serious viral reactivation.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/37861217/">Ramos et al. · NEJM ↗</a> <a href="https://www.fda.gov/news-events/press-announcements/fda-approves-new-indication-tzield-teplizumab-certain-pediatric-patients-recently-diagnosed-stage-3">FDA · accelerated approval ↗</a> <a href="https://clinicaltrials.gov/study/NCT03875729">NCT03875729 ↗</a></div>
+      </div>
+    </details>
+    <details id="autologous" data-track="Replace">
+      <summary><span class="year">2024</span>
+        <span>Islets from a patient’s own cells<small>Replace · One case</small></span>
+        <span class="finding">Off insulin from day 75<small>Through the 1-year visit</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · One participant in China with type 1 diabetes and a previous liver transplant.</p>
+        <p><b>Finding</b> · Islet cells made from the recipient’s own reprogrammed cells supplied enough insulin through follow-up. The team reported no transplant-related abnormalities at one year.</p>
+        <p><b>Limits and risks</b> · This person was already taking immune-suppressing drugs for a liver transplant. Using a person’s own cells may avoid donor mismatch but leaves the question of recurrent autoimmunity open. Rare harms need larger studies.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/39326417/">Wang et al. · Cell ↗</a> <a href="https://www.nature.com/articles/s41591-024-03394-9">Nature Medicine · prior transplant ↗</a></div>
+      </div>
+    </details>
+    <details id="vx264" data-track="Protect">
+      <summary><span class="year">2025</span>
+        <span>VX-264 · cells inside a device<small>Protect · Sponsor report</small></span>
+        <span class="finding">Missed the C-peptide target<small>Day 90 · Part B</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · Phase 1/2 trial in people with type 1 diabetes. The sponsor did not give the Part B analysis denominator in this update.</p>
+        <p><b>Finding</b> · A barrier aimed to protect cells while letting nutrients and insulin pass. The increase in peak C-peptide after a test meal fell short. Vertex stopped advancing this design.</p>
+        <p><b>Limits and risks</b> · The sponsor described tolerability as generally favorable. The announcement cannot establish long-term safety or explain why output was low. It tests one device, leaving other designs open.</p>
+        <div class="refs"><a href="https://investors.vrtx.com/news-releases/news-release-details/vertex-announces-program-updates-type-1-diabetes-portfolio">Vertex · program update ↗</a> <a href="https://clinicaltrials.gov/study/NCT05791201">NCT05791201 ↗</a></div>
+      </div>
+    </details>
+    <details id="zimislecel" data-track="Replace">
+      <summary><span class="year">2025</span>
+        <span>Zimislecel · stem cell–derived islets<small>Replace · Interim phase 1/2</small></span>
+        <span class="finding">10 of 12 off insulin<small>Full-dose group · day 365</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · 14 participants in the analysis, including 12 who received a full dose. All received systemic immunosuppression.</p>
+        <p><b>Finding</b> · All 14 had detectable C-peptide. All 12 full-dose recipients had no severe lows in the specified window and reached A1C below 7%. Insulin independence was a secondary outcome in this publication.</p>
+        <p><b>Limits and risks</b> · Small, uncontrolled interim analysis. Serious neutropenia occurred in three participants. Two deaths were reported, from cryptococcal meningitis and progression of a pre-existing neurologic condition. These events alone do not establish causality. The paper cannot tell us who will stay off insulin for five years.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/40544428/">Reichman et al. · NEJM ↗</a> <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa2506549">Full paper · results and safety ↗</a> <a href="https://clinicaltrials.gov/study/NCT04786262">NCT04786262 ↗</a></div>
+      </div>
+    </details>
+    <details id="up421" data-track="Protect">
+      <summary><span class="year">2026</span>
+        <span>UP421 · modified donor islets<small>Protect · One case + follow-up</small></span>
+        <span class="finding">C-peptide without immune drugs<small>12 weeks → 14 months</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · One person with long-standing type 1 diabetes, followed in both the 2025 report and the 2026 letter.</p>
+        <p><b>Finding</b> · The transplanted cells produced insulin in response to glucose without systemic immunosuppression. The 14-month report extends observation in the same person. The early paper reported four adverse events, none serious.</p>
+        <p><b>Limits and risks</b> · This was a small graft to test survival and function. It did not establish insulin independence. One recipient cannot establish long-term safety, sufficient output at larger scale or whether this works across people.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/40757665/">Carlsson et al. · 12 weeks ↗</a> <a href="https://pubmed.ncbi.nlm.nih.gov/42430558/">NEJM · follow-up letter ↗</a> <a href="https://www.sec.gov/Archives/edgar/data/1770121/000119312526449791/sana-ex99_1.htm">Company disclosure · 14 months ↗</a> <a href="https://clinicaltrials.gov/study/NCT06239636">NCT06239636 ↗</a></div>
+      </div>
+    </details>
+    <details id="diabil" data-track="Preserve">
+      <summary><span class="year">2026</span>
+        <span>DIABIL-2 · immune regulation<small>Preserve · Randomized trial</small></span>
+        <span class="finding">No significant preservation<small>C-peptide at 12 months</small></span>
+      </summary>
+      <div class="body">
+        <p><b>Who</b> · 141 people ages 6–35 with recent-onset disease, randomly assigned to two low-dose IL-2 regimens or placebo.</p>
+        <p><b>Finding</b> · Regulatory T cells, which help restrain immune responses, increased. The trial found no statistically significant advantage in the change in meal-stimulated C-peptide versus placebo.</p>
+        <p><b>Limits and risks</b> · A change in immune cells alone cannot demonstrate protection of beta cells. Nine participants in each pooled treatment and placebo group reported serious adverse events. One in each group was considered probably treatment-related.</p>
+        <div class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/42822480/">DIABIL-2 · Lancet Diabetes &amp; Endocrinology ↗</a> <a href="https://clinicaltrials.gov/study/NCT02411253">NCT02411253 ↗</a></div>
+      </div>
+    </details></div>
+    <details class="fold"><summary>How to read a claim about a cure</summary>
+      <p><b>Function</b> · Can the cells release insulin in response to food? <b>Daily benefit</b> · What happened to severe lows, time in range and A1C? <b>Independence</b> · Did the person stop using insulin, and for how long? <b>Burden</b> · What procedures, drugs, harms and costs remain?</p>
+      <p>Check the denominator and missing follow-up. A one-person report can show possibility. It cannot estimate what fraction of people will benefit. Look for a comparison group, independent replication and several years of follow-up.</p>
+      <p><a href="https://pubmed.ncbi.nlm.nih.gov/29528967/">Igls consensus on beta-cell replacement outcomes ↗</a></p>
+    </details>
+  </section>
+  <section id="contribute">
+    <span class="kicker">Open research project</span>
+    <h2>Help make trial results comparable</h2>
+    <p><strong>First question</strong> &nbsp; How often do studies show insulin production, sustained independence and freedom from immune drugs in the same participants?</p>
+    <div class="example">
+      <h3>Start with one discrepancy</h3>
+      <p>The <a href="https://pubmed.ncbi.nlm.nih.gov/40544428/">2025 zimislecel paper</a> reports who was off insulin <strong>on day 365 after infusion</strong>. The <a href="https://clinicaltrials.gov/study/NCT04786262">September 2026 registry</a> asks about independence with no severe lows <strong>one year after independence begins</strong> in parts B and C.</p>
+      <p>Imagine someone stops using insulin on day 300 and is still off on day 365. That gives us 65 days of observation off insulin. We need follow-up to day 665 to assess a full year. Trial versions and analysis populations can change. Compare the protocol history before interpreting the difference.</p>
+    </div>
+    <ol>
+      <li><b>Reproduce the check.</b> Run <code>python3 registry.py</code> in the <a href="https://github.com/masonearl/type-1-diabetes-cure-research">public repository</a>. It compares six public records against a dated snapshot and flags changes for review.</li>
+      <li><b>Add one paper.</b> Record the exact start of follow-up, who was counted, medication burden and harms. Mark missing outcomes as unknown. Link later reports on the same people.</li>
+      <li><b>Ask for a second read.</b> Have a clinician or researcher check each definition. Ask people living with T1D which burdens are missing. Use published, aggregate evidence only.</li>
+    </ol>
+    <p>To explore participation, <a href="https://www.breakthrought1d.org/clinical-trials/">Breakthrough T1D</a> offers a trial finder and education volunteers. Eligibility varies. Discuss study commitments and risks with a diabetes care team.</p>
+  </section>
+  <div class="endnote">Educational review of selected studies and US decisions. This is not a systematic review or a treatment guide. Never use this illustration to change or stop insulin.</div>
+</div>
+</main>
+<script>
+(() => {
+  const root = document.getElementById('t1');
+  const get = id => document.getElementById(id);
+  const states = {
+    usual: ['01 / 05 · Feedback', 'The signal adjusts itself',
+      'A meal raises blood glucose. Beta cells in clusters called islets release insulin along with C-peptide. As glucose falls, the signal eases.',
+      'Your beta cells', 'Rises with a meal', 'Absent in this example',
+      'Beta cells', 'Islet', 'Insulin + C-peptide', 'paths', 'Explore the three research paths'],
+    loss: ['02 / 05 · Autoimmunity', 'The signal weakens',
+      'Some T cells mistakenly target beta cells. Fewer working cells are left to respond to a meal. The surviving cells may still make a little insulin. Progression varies from person to person.',
+      'Remaining beta cells', 'Low or absent', 'Targets beta cells',
+      'Cell loss', 'Residual cell', 'Less secretion', 'tn10', 'Can we delay progression?'],
+    supply: ['03 / 05 · Management', 'Insulin can come from outside',
+      'A pump or injection supplies insulin that helps muscle take up glucose and slows glucose release by the liver. It adds no C-peptide and does not restore the missing cells.',
+      'Pump or injection', 'None from the medicine', 'Still unresolved',
+      'Cell loss', 'Residual cell', 'Supplied insulin', 'paths', 'What would restore production?'],
+    graft: ['04 / 05 · Replacement', 'New cells can sense glucose',
+      'A graft of functioning islets can respond to a meal. Cells from another person face two threats. The immune system may recognize donated tissue as foreign and may again target beta cells.',
+      'Transplanted islets', 'Graft can release it', 'Graft needs protection',
+      'New cells', 'Graft', 'Insulin + C-peptide', 'zimislecel', 'What happened in 12 recipients?'],
+    goal: ['05 / 05 · Research goal', 'Can the cells keep working?',
+      'Imagine a graft with enough output and lasting protection without suppressing the whole immune system. The ring marks a goal. A barrier, targeted tolerance and modified cells are different approaches.',
+      'Functioning graft', 'Would rise with food', 'Control remains a goal',
+      'Hypothesis', 'Protection', 'Desired response', 'up421', 'What has one case shown?']
+  };
+  function choose(mode) {
+    root.dataset.mode = mode;
+    const values = states[mode];
+    ['step','state-title','state-copy','source','peptide','risk','beta-label','state-label','vessel-label']
+      .forEach((id, i) => { get(id).textContent = values[i]; });
+    get('islet-caption').textContent = values[2];
+    get('related').href = '#' + values[9];
+    get('related').textContent = values[10] + ' ↓';
+    root.querySelectorAll('button[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === mode));
+  }
+  function filter(track) {
+    let count = 0;
+    root.querySelectorAll('[data-track]').forEach(row => {
+      row.hidden = track !== 'All' && row.dataset.track !== track;
+      if (!row.hidden) count++;
+    });
+    root.querySelectorAll('[data-filter]').forEach(b => b.setAttribute('aria-pressed', b.dataset.filter === track));
+    get('shown').textContent = count + ' studies';
+  }
+  function reveal(hash) {
+    const target = get(hash.slice(1));
+    if (!target || !target.matches('#t1 details[data-track]')) return;
+    if (target.hidden) filter('All');
+    target.open = true;
+    target.scrollIntoView({block: 'start'});
+    target.querySelector('summary').focus({preventScroll:true});
+  }
+  root.querySelectorAll('.choices,.filters').forEach(bar => bar.hidden = false);
+  root.addEventListener('click', event => {
+    const node = event.target.closest('button,a');
+    if (!node) return;
+    if (node.dataset.mode) choose(node.dataset.mode);
+    if (node.dataset.filter) filter(node.dataset.filter);
+    if (node.getAttribute('href')?.startsWith('#')) reveal(node.hash);
+  });
+  window.addEventListener('hashchange', () => reveal(location.hash));
+  choose('usual');
+  filter('All');
+  if (location.hash) reveal(location.hash);
+})();
+</script>
+</body></html>
