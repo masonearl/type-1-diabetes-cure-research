@@ -25,18 +25,23 @@ def collect(nct, directory=None):
     if p["identificationModule"]["nctId"] != nct:
         raise ValueError("Registry returned the wrong trial")
     status = p["statusModule"]
-    outcomes = p["outcomesModule"]["primaryOutcomes"]
-    fingerprints = []
-    for outcome in outcomes:
-        body = json.dumps(outcome, sort_keys=True).encode()
-        fingerprints.append(hashlib.sha256(body).hexdigest())
+    outcomes = p["outcomesModule"]
     return {
         "updated": status["lastUpdatePostDateStruct"]["date"],
         "status": status["overallStatus"],
         "enrollment": p["designModule"]["enrollmentInfo"],
         "registry_results": study["hasResults"],
-        "primary_outcome_sha256": fingerprints,
+        "primary_outcome_sha256": fingerprints(outcomes["primaryOutcomes"]),
+        "secondary_outcome_sha256": fingerprints(outcomes.get("secondaryOutcomes", [])),
     }
+
+
+def fingerprints(outcomes):
+    digests = []
+    for outcome in outcomes:
+        body = json.dumps(outcome, sort_keys=True).encode()
+        digests.append(hashlib.sha256(body).hexdigest())
+    return digests
 
 
 def main():

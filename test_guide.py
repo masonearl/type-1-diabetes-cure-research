@@ -1,8 +1,7 @@
 import json
-import re
 import unittest
 import xml.etree.ElementTree as ET
-from pathlib import Path
+import re
 from html.parser import HTMLParser
 
 from build import build, read, ROOT
@@ -44,6 +43,9 @@ class EvidenceTests(unittest.TestCase):
             self.assertIn(snapshot["enrollment"]["type"], ("ACTUAL", "ESTIMATED"))
             self.assertTrue(snapshot["primary_outcome_sha256"])
             self.assertIsInstance(snapshot["registry_results"], bool)
+            self.assertIn("secondary_outcome_sha256", snapshot)
+            self.assertIn(nct, read("endpoints.md"))
+            self.assertIn(snapshot["updated"], read("endpoints.md"))
 
     def test_guide_links_and_offline_content(self):
         page = read("index.html")

@@ -1,6 +1,6 @@
 # Type 1 diabetes cure research
 
-[Explore the interactive guide](https://www.masonearl.com/pages/wiki/type-1-diabetes/cure-research.html) · [Study data](data/evidence.json) · [How to contribute](CONTRIBUTING.md)
+[Explore the interactive guide](https://www.masonearl.com/pages/wiki/type-1-diabetes/cure-research.html) · [Six-study comparison](endpoints.md) · [Study data](data/evidence.json) · [How to contribute](CONTRIBUTING.md)
 
 Can people make enough insulin in response to meals **and** keep that ability for years without chronic immune suppression? What risks, costs and follow-up would remain? No broadly available cure meeting those goals has been established.
 
@@ -21,7 +21,7 @@ Open [index.html](index.html) locally in a browser to explore five states of an 
 
 ## A first project for software contributors
 
-Build an auditable crosswalk from what a trial registered to what a paper reported. The first example compares [the registry](https://clinicaltrials.gov/study/NCT04786262) with [the paper](https://pubmed.ncbi.nlm.nih.gov/40544428/). Being off insulin on day 365 after infusion is different from following a person for a year after insulin independence starts. Later trial parts, amendments and changing endpoints can explain differences. Check historical versions before making inferences.
+[Compare the registered endpoints with six published results](endpoints.md). One example compares [the registry](https://clinicaltrials.gov/study/NCT04786262) with [the paper](https://pubmed.ncbi.nlm.nih.gov/40544428/). Being off insulin on day 365 after infusion is different from following a person for a year after insulin independence starts. The registry includes both outcomes. Later trial parts, amendments and changing endpoints can explain differences. Check historical versions before making inferences.
 
 Python 3.10+ with the standard library is sufficient.
 
@@ -31,7 +31,7 @@ python3 -m unittest -v
 python3 registry.py
 ```
 
-The last command queries six [ClinicalTrials.gov](https://clinicaltrials.gov/data-api/about-api) study records. The [snapshot](data/registry.json) contains selected public metadata and SHA-256 fingerprints of primary outcome objects as retrieved on December 13, 2026. The date in each row is the registry’s own last update. A difference prompts review and exits with code 1. No files are overwritten. Registry enrollment may be estimated or span multiple arms. A missing registry results posting does not imply a lack of publications.
+The last command queries six [ClinicalTrials.gov](https://clinicaltrials.gov/data-api/about-api) study records. The [snapshot](data/registry.json) contains selected public metadata and SHA-256 fingerprints of primary and secondary outcome objects as retrieved on December 13, 2026. The date in each row is the registry’s own last update. A difference prompts review and exits with code 1. No files are overwritten. Registry enrollment may be estimated or span multiple arms. A missing registry results posting does not imply a lack of publications.
 
 ## Scope
 

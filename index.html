@@ -415,12 +415,12 @@
     <h2>Help make trial results comparable</h2>
     <p><strong>First question</strong> &nbsp; How often do studies show insulin production, sustained independence and freedom from immune drugs in the same participants?</p>
     <div class="example">
-      <h3>Start with one discrepancy</h3>
-      <p>The <a href="https://pubmed.ncbi.nlm.nih.gov/40544428/">2025 zimislecel paper</a> reports who was off insulin <strong>on day 365 after infusion</strong>. The <a href="https://clinicaltrials.gov/study/NCT04786262">September 2026 registry</a> asks about independence with no severe lows <strong>one year after independence begins</strong> in parts B and C.</p>
+      <h3>When does the clock start?</h3>
+      <p>The <a href="https://pubmed.ncbi.nlm.nih.gov/40544428/">2025 zimislecel paper</a> reports who was off insulin <strong>on day 365 after infusion</strong>. The <a href="https://clinicaltrials.gov/study/NCT04786262">September 2026 registry</a> includes that secondary outcome. A separate primary outcome asks about independence with no severe lows <strong>one year after independence begins</strong> in parts B and C.</p>
       <p>Imagine someone stops using insulin on day 300 and is still off on day 365. That gives us 65 days of observation off insulin. We need follow-up to day 665 to assess a full year. Trial versions and analysis populations can change. Compare the protocol history before interpreting the difference.</p>
     </div>
     <ol>
-      <li><b>Reproduce the check.</b> Run <code>python3 registry.py</code> in the <a href="https://github.com/masonearl/type-1-diabetes-cure-research">public repository</a>. It compares six public records against a dated snapshot and flags changes for review.</li>
+      <li><b>Reproduce the check.</b> Read the <a href="https://github.com/masonearl/type-1-diabetes-cure-research/blob/main/endpoints.md">six-study comparison</a>. Run <code>python3 registry.py</code> in the <a href="https://github.com/masonearl/type-1-diabetes-cure-research">public repository</a>. It compares six public records against a dated snapshot and flags changes for review.</li>
       <li><b>Add one paper.</b> Record the exact start of follow-up, who was counted, medication burden and harms. Mark missing outcomes as unknown. Link later reports on the same people.</li>
       <li><b>Ask for a second read.</b> Have a clinician or researcher check each definition. Ask people living with T1D which burdens are missing. Use published, aggregate evidence only.</li>
     </ol>
