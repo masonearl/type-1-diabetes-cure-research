@@ -4,7 +4,13 @@
 
 Can people make enough insulin in response to meals **and** keep that ability for years without chronic immune suppression? What risks, costs and follow-up would remain? No broadly available cure meeting those goals has been established.
 
-Open [index.html](index.html) locally in a browser to explore five states of an islet, from a usual meal response to a hypothetical protected graft. All text, diagrams and code work offline. The guide uses a conceptual model and selected human reports reviewed on December 13, 2026. It makes no dosing or treatment recommendations.
+Open [index.html](index.html) locally in a browser to explore [the autoimmune response](https://www.masonearl.com/pages/wiki/type-1-diabetes/cure-research.html#autoimmunity) and five states of an islet, from a usual meal response to a hypothetical protected graft. All text, diagrams and code work offline. The guide uses a conceptual model and selected human reports reviewed on December 13, 2026. It makes no dosing or treatment recommendations.
+
+## Why do T cells attack beta cells?
+
+Follow tolerance, recognition at the cell surface, injury and the resulting change in insulin secretion. Then vary two assumptions independently. If only a few cells are left, what does quieting the attack actually fix?
+
+[Human donor evidence](https://pubmed.ncbi.nlm.nih.gov/29429978/), [a molecular study](https://pubmed.ncbi.nlm.nih.gov/22245737/) and [2026 tissue research](https://pubmed.ncbi.nlm.nih.gov/42327043/) illustrate different parts of the same question. The four views are conceptual. They are not the clinical stages or a prediction of an individual’s disease course.
 
 ## What has actually changed?
 

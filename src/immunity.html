@@ -1,0 +1,71 @@
+<section id="autoimmunity" aria-labelledby="immune-title">
+  <h2 id="immune-title">Why do T cells attack beta cells?</h2>
+  <p class="intro">The immune system usually tolerates the body’s own proteins. In type 1 diabetes, that protection can fail. Follow one route from recognition to injury.</p>
+  <div class="immune-steps" role="group" aria-label="Explore the immune response" hidden>
+    <button data-immune-step="restraint" aria-pressed="true">Tolerance</button>
+    <button data-immune-step="recognition">Recognition</button>
+    <button data-immune-step="injury">Attack</button>
+    <button data-immune-step="function">Afterward</button>
+  </div>
+  <div class="lab immune-lab" data-scene="restraint">
+    <div class="visual">
+      @@IMMUNE_ART@@
+      <div class="immune-key"><span>● Beta cell</span><span>◆ CD8 T cell</span><span>✳ Regulatory T cell</span></div>
+    </div>
+    <div class="explain">
+      <div aria-live="polite" aria-atomic="true">
+        <span class="kicker" id="immune-position">01 / 04 · Immune tolerance</span>
+        <h3 id="immune-headline">Recognition can be harmless</h3>
+        <p id="immune-copy">Some T cells can recognize proteins in our own tissues. Several safeguards, including regulatory T cells, normally restrain them. The beta cell can keep making insulin.</p>
+        <p id="immune-observation">In a human donor study, researchers found islet-reactive CD8 T cells in the blood of people both with and without type 1 diabetes.</p>
+        <a id="immune-cite" href="https://pubmed.ncbi.nlm.nih.gov/29429978/">Read the donor study ↗</a>
+      </div>
+      <div class="immune-pager" hidden>
+        <button id="immune-back" disabled>Back</button>
+        <button id="immune-next">Next · Recognition →</button>
+      </div>
+    </div>
+  </div>
+  <p class="note">These are four views of a mechanism, separate from clinical stages 1–3. Events can overlap. Different islets can be affected at different times. This illustration cannot tell when or why a particular person developed T1D.</p>
+  <details class="fold">
+    <summary>Why beta cells? What starts the attack?</summary>
+    <p>Beta cells make large amounts of insulin. Fragments of its precursor are among several targets that immune cells can recognize. A beta cell can display such a fragment on a surface protein called HLA class I. An activated CD8 T cell with a matching receptor can damage the cell.</p>
+    <p>Other immune cells take part. Antigen-presenting cells show protein fragments to helper T cells, which can help coordinate the response. Regulatory T cells help keep it in check. Genes, including HLA variants, and environmental factors influence risk. The precise trigger in an individual usually remains unknown.</p>
+    <p>In a 2026 study of donated pancreases, highly beta-cell-reactive CD8 T cells were concentrated in donors with T1D. This tissue evidence helps explain why studying blood alone can miss part of the picture. It cannot establish what started the disease.</p>
+    <p class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/42327043/">2026 donor study ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12312826/">Immunology review ↗</a><a href="https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes">NIDDK causes ↗</a></p>
+  </details>
+  <details class="fold">
+    <summary>What can a blood test tell us?</summary>
+    <p><b>Islet autoantibodies</b> are clues that an immune response has developed. They can appear years before symptoms. They cannot count surviving beta cells or show exactly how much injury is happening today.</p>
+    <p><b>C-peptide</b> is released when living cells secrete insulin. It can still be measurable after diagnosis. As working beta cells are lost or become less effective, the body can struggle to respond to meals. Supplied insulin can lower glucose without producing C-peptide.</p>
+    <p class="refs"><a href="https://www.trialnet.org/t1d-facts">TrialNet staging ↗</a><a href="https://medlineplus.gov/ency/article/003701.htm">C-peptide test ↗</a></p>
+  </details>
+  <div class="thought" id="immune-experiment">
+    <h3>Would stopping the attack be enough?</h3>
+    <p>Change one condition at a time. Try quieting the attack while only a few working cells remain.</p>
+    <div class="experiment-ui" hidden>
+      <div class="experiment-control">
+        <fieldset><legend>Immune attack</legend><button data-assault="active" aria-pressed="true">Active</button><button data-assault="quiet">Quiet</button></fieldset>
+        <fieldset><legend>Working beta cells</legend><button data-reserve="few" aria-pressed="true">Few</button><button data-reserve="many">Many</button></fieldset>
+      </div>
+      <div class="experiment-result" data-assault="active" data-reserve="few">
+        <div class="mini-islet" aria-hidden="true">
+          <span class="sentinel">◆</span>
+          <span class="cluster"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="sentinel">◆</span>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <b id="result-name"></b>
+          <p id="result-copy"></p>
+          <a id="result-link" href="#zimislecel"></a>
+        </div>
+      </div>
+    </div>
+    <noscript><p>Stopping injury could preserve remaining function. If very few cells remain, making enough insulin may also require restoring or replacing cells. New cells still need protection.</p></noscript>
+    <p class="note">A thought experiment. The dots are symbolic. These controls change assumptions, not treatment effects or predicted insulin levels. The linked studies test parts of each question.</p>
+  </div>
+  <details class="fold">
+    <summary>Check yourself · A graft makes C-peptide. What does that prove?</summary>
+    <p>The graft can secrete insulin if the signal comes from its cells. To assess independence, check how long the recipient went without supplied insulin, glucose control, severe lows and immune medications. See <a href="#up421">the one-person UP421 report</a>.</p>
+  </details>
+</section>

@@ -1,0 +1,49 @@
+#t1 #autoimmunity{scroll-margin-top:72px}
+#t1 .immune-steps,#t1 .immune-pager,#t1 .experiment-control,#t1 .immune-key{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#t1 .immune-steps{margin:0 0 12px;scroll-margin-top:74px}
+#t1 .immune-lab .visual{background:#0e1e24}
+#t1 .immune-lab .visual svg{font:500 16px system-ui,sans-serif}
+#t1 .immune-lab svg>.im-normal,#t1 .im-recognition,#t1 .im-injury,#t1 .im-function{display:none}
+#t1 [data-scene=restraint] .visual .im-normal,#t1 [data-scene=recognition] .im-recognition,
+#t1 [data-scene=injury] .im-injury,#t1 [data-scene=function] .im-function{display:inline}
+#t1 .immune-key{font-size:12px;justify-content:center;gap:4px 12px;color:#ffd697;padding:7px 6px 12px}
+#t1 .immune-key span:nth-child(2){color:#d7cdff}
+#t1 .immune-key span:nth-child(3){color:#91ebd2}
+#t1 .immune-lab:not([data-scene=restraint]) .immune-key{visibility:hidden}
+#t1 .immune-pager{margin-top:14px;justify-content:space-between}
+#t1 .immune-pager button:disabled{opacity:.55;cursor:default;border-color:transparent}
+#t1 #immune-next{color:var(--teal);border-color:var(--teal)}
+#t1 #immune-observation{border-left:2px solid var(--teal);padding-left:11px;margin-bottom:7px}
+#t1 #autoimmunity a{font-size:14px}
+#t1 .thought{margin:14px 0 0;padding:18px 0 7px;border-top:1px solid var(--line)}
+#t1 .thought h3{margin-bottom:6px}
+#t1 .experiment-ui{display:grid;grid-template-columns: minmax(180px, .65fr) 1.35fr;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+#t1 .experiment-control{gap:13px}
+#t1 fieldset{border:0;min-width:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;flex:1 1 180px}
+#t1 legend{font-weight:550;font-size:14px;margin:0 0 5px;padding:0}
+#t1 fieldset button{flex:1}
+#t1 .experiment-result{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center}
+#t1 .experiment-result p{font-size:15px;margin:5px 0}
+#t1 .mini-islet{display:flex;align-items:center;justify-content:center;gap:2px;border-radius:45%;background:radial-gradient(#24343a,#101f2400);padding:10px 0}
+#t1 .cluster{width:74px;height:72px;position:relative}
+#t1 .cluster i{position:absolute;left:26px;top:25px;display:block;width:22px;height:22px;background:radial-gradient(circle at 55% 48%,#673754 0 28%,#ffe0aa 32%,#cd7a46 66%);border-radius:50%;border:1px solid #ffd09d}
+#t1 .cluster i:nth-child(2){transform:translate(-24px)}
+#t1 .cluster i:nth-child(3){transform:translate(24px)}
+#t1 .cluster i:nth-child(4){transform:translate(-12px,-21px)}
+#t1 .cluster i:nth-child(5){transform:translate(12px,-21px)}
+#t1 .cluster i:nth-child(6){transform:translate(-12px,21px)}
+#t1 .cluster i:nth-child(7){transform:translate(12px,21px)}
+#t1 [data-reserve=few] .cluster i:nth-child(n+3){opacity:.13}
+#t1 .sentinel{color:#b8acff;font-size:19px}
+#t1 [data-assault=quiet] .sentinel{visibility:hidden}
+@media(max-width:740px){
+  #t1 .immune-steps button{flex:1 1 42%}
+  #t1 .immune-lab:not([data-scene=restraint]) .immune-key{display:none}
+  #t1 .immune-lab .visual{min-height:0}
+  #t1 .experiment-ui{grid-template-columns:1fr;padding:12px;gap:10px}
+  #t1 .experiment-control{gap:8px}
+  #t1 .experiment-control fieldset{flex-basis:135px}
+  #t1 .experiment-control button{padding:7px 9px}
+  #t1 .experiment-result{grid-template-columns:1fr;gap:6px}
+  #t1 .mini-islet{padding:0}
+}
