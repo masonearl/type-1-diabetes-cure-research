@@ -117,6 +117,55 @@
   #t1 nav a{font-size:13px}
   #t1 .chart{padding:12px 9px}
 }
+#t1 #autoimmunity{scroll-margin-top:72px}
+#t1 .immune-steps,#t1 .immune-pager,#t1 .experiment-control,#t1 .immune-key{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+#t1 .immune-steps{margin:0 0 12px;scroll-margin-top:74px}
+#t1 .immune-lab .visual{background:#0e1e24}
+#t1 .immune-lab .visual svg{font:500 16px system-ui,sans-serif}
+#t1 .immune-lab svg>.im-normal,#t1 .im-recognition,#t1 .im-injury,#t1 .im-function{display:none}
+#t1 [data-scene=restraint] .visual .im-normal,#t1 [data-scene=recognition] .im-recognition,
+#t1 [data-scene=injury] .im-injury,#t1 [data-scene=function] .im-function{display:inline}
+#t1 .immune-key{font-size:12px;justify-content:center;gap:4px 12px;color:#ffd697;padding:7px 6px 12px}
+#t1 .immune-key span:nth-child(2){color:#d7cdff}
+#t1 .immune-key span:nth-child(3){color:#91ebd2}
+#t1 .immune-lab:not([data-scene=restraint]) .immune-key{visibility:hidden}
+#t1 .immune-pager{margin-top:14px;justify-content:space-between}
+#t1 .immune-pager button:disabled{opacity:.55;cursor:default;border-color:transparent}
+#t1 #immune-next{color:var(--teal);border-color:var(--teal)}
+#t1 #immune-observation{border-left:2px solid var(--teal);padding-left:11px;margin-bottom:7px}
+#t1 #autoimmunity a{font-size:14px}
+#t1 .thought{margin:14px 0 0;padding:18px 0 7px;border-top:1px solid var(--line)}
+#t1 .thought h3{margin-bottom:6px}
+#t1 .experiment-ui{display:grid;grid-template-columns: minmax(180px, .65fr) 1.35fr;align-items:center;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+#t1 .experiment-control{gap:13px}
+#t1 fieldset{border:0;min-width:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;flex:1 1 180px}
+#t1 legend{font-weight:550;font-size:14px;margin:0 0 5px;padding:0}
+#t1 fieldset button{flex:1}
+#t1 .experiment-result{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center}
+#t1 .experiment-result p{font-size:15px;margin:5px 0}
+#t1 .mini-islet{display:flex;align-items:center;justify-content:center;gap:2px;border-radius:45%;background:radial-gradient(#24343a,#101f2400);padding:10px 0}
+#t1 .cluster{width:74px;height:72px;position:relative}
+#t1 .cluster i{position:absolute;left:26px;top:25px;display:block;width:22px;height:22px;background:radial-gradient(circle at 55% 48%,#673754 0 28%,#ffe0aa 32%,#cd7a46 66%);border-radius:50%;border:1px solid #ffd09d}
+#t1 .cluster i:nth-child(2){transform:translate(-24px)}
+#t1 .cluster i:nth-child(3){transform:translate(24px)}
+#t1 .cluster i:nth-child(4){transform:translate(-12px,-21px)}
+#t1 .cluster i:nth-child(5){transform:translate(12px,-21px)}
+#t1 .cluster i:nth-child(6){transform:translate(-12px,21px)}
+#t1 .cluster i:nth-child(7){transform:translate(12px,21px)}
+#t1 [data-reserve=few] .cluster i:nth-child(n+3){opacity:.13}
+#t1 .sentinel{color:#b8acff;font-size:19px}
+#t1 [data-assault=quiet] .sentinel{visibility:hidden}
+@media(max-width:740px){
+  #t1 .immune-steps button{flex:1 1 42%}
+  #t1 .immune-lab:not([data-scene=restraint]) .immune-key{display:none}
+  #t1 .immune-lab .visual{min-height:0}
+  #t1 .experiment-ui{grid-template-columns:1fr;padding:12px;gap:10px}
+  #t1 .experiment-control{gap:8px}
+  #t1 .experiment-control fieldset{flex-basis:135px}
+  #t1 .experiment-control button{padding:7px 9px}
+  #t1 .experiment-result{grid-template-columns:1fr;gap:6px}
+  #t1 .mini-islet{padding:0}
+}
 </style>
 </head><body><main>
 <div id="t1" data-mode="usual">
@@ -127,8 +176,166 @@
   <h1>What would a cure have to fix?</h1>
   <p class="lede">Beta cells sense rising glucose and release insulin. In type 1 diabetes, immune cells attack them. A lasting solution needs <strong>enough working cells</strong> and <strong>a way to keep them working safely.</strong></p>
   <nav aria-label="Research sections">
-    <a href="#mechanism">01 &nbsp; Mechanism</a><a href="#evidence">02 &nbsp; Human studies</a><a href="#contribute">03 &nbsp; Contribute</a>
+    <a href="#autoimmunity">Immune attack</a><a href="#mechanism">Insulin response</a><a href="#evidence">Human studies</a><a href="#contribute">Contribute</a>
   </nav>
+  <section id="autoimmunity" aria-labelledby="immune-title">
+  <h2 id="immune-title">Why do T cells attack beta cells?</h2>
+  <p class="intro">The immune system usually tolerates the body’s own proteins. In type 1 diabetes, that protection can fail. Follow one route from recognition to injury.</p>
+  <div class="immune-steps" role="group" aria-label="Explore the immune response" hidden>
+    <button data-immune-step="restraint" aria-pressed="true">Tolerance</button>
+    <button data-immune-step="recognition">Recognition</button>
+    <button data-immune-step="injury">Attack</button>
+    <button data-immune-step="function">Afterward</button>
+  </div>
+  <div class="lab immune-lab" data-scene="restraint">
+    <div class="visual">
+      <svg viewBox="0 0 420 288" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="immune-description">
+  <title id="immune-description">A regulatory T cell helps restrain an immune response near a functioning beta cell.</title>
+  <defs>
+    <radialGradient id="im-field"><stop stop-color="#25454d"/><stop offset="1" stop-color="#0e1e24"/></radialGradient>
+    <radialGradient id="im-beta" cx=".37" cy=".28" r=".76"><stop stop-color="#ffdeb0"/><stop offset=".62" stop-color="#e99e55"/><stop offset="1" stop-color="#88482b"/></radialGradient>
+    <radialGradient id="im-nucleus" cx=".32" cy=".25"><stop stop-color="#895176"/><stop offset="1" stop-color="#42243e"/></radialGradient>
+    <radialGradient id="im-t" cx=".35" cy=".27" r=".75"><stop stop-color="#d0dcff"/><stop offset=".67" stop-color="#9391db"/><stop offset="1" stop-color="#514585"/></radialGradient>
+    <radialGradient id="im-reg"><stop stop-color="#197c75"/><stop offset="1" stop-color="#6edbc3"/></radialGradient>
+    <pattern id="im-grain" width="38" height="46" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="18" r="1.2" fill="#a7d8e5" opacity=".22"/><circle cx="30" cy="37" r=".85" fill="#fff5cb" opacity=".2"/>
+    </pattern>
+    <g id="im-bcell">
+      <path d="M-65-18C-62-49-37-70-3-66S60-50 66-10Q74 18 51 43Q22 73-14 65Q-52 58-64 19Q-69 4-65-18Z" stroke="#ffd995" stroke-width="2" fill="url(#im-beta)"/>
+      <path d="M-54-14Q-51-49-9-54M54-6Q59 31 21 48" stroke="#ffecc1" fill="none" stroke-linecap="round" stroke-width="3" opacity=".65"/>
+      <ellipse cx="7" cy="3" rx="30" ry="32" fill="url(#im-nucleus)" stroke="#ffdeaf" stroke-width="2"/>
+      <circle cx="14" cy="9" r="11" fill="#331f35" opacity=".72"/>
+      <path d="M-34-19q-8 18-1 34m-8-37q-10 23-1 43m-8-43q-10 22-2 38" stroke="#a35638" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M-23-38h1m10 3h1m6-12h1m12 6h1m15 1h1m13 8h1m3 12h1m-68 47h1m-4 10h1m11 4h1m12 7h1m16-6h1m26-21h1m5-14h1m-45 49h1" stroke="#954838" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="im-cd8">
+      <path d="M-51-19L-40-32-35-44-18-45-8-54 9-50 21-52 29-42 43-36 45-24 54-14 50-4 55 6 47 20 46 32 29 38 21 49 8 47-6 54-19 49-30 50-37 41-48 36-46 23-55 10-50-2-56-10Z" stroke-width="2" stroke="#c6c5ff" fill="url(#im-t)"/>
+      <path d="M-37 2Q-39-27-12-33Q17-40 26-20C37-8 13-4 20 8S18 38-7 34Q-32 32-37 2Z" fill="#514588" stroke="#e2d9fd" stroke-width="2"/>
+      <path d="M-24-8Q-16-29 9-21M-9 20Q1 23 7 16" fill="none" stroke="#8971b8" stroke-linecap="round" stroke-width="7"/>
+      <circle cx="37" cy="-9" r="5" fill="#615292"/><circle cx="32" cy="4" r="6" fill="#615292"/><circle cx="39" cy="15" r="4" fill="#615292"/>
+    </g>
+    <g id="im-regcell">
+      <path d="M-38-4L-42-18-28-25-19-42-4-36 12-43 22-30 38-23 36-9 45 4 32 16 31 32 17 32 5 43-8 36-23 40-30 26-43 17-36 7Z" fill="url(#im-reg)" stroke="#bbffea" stroke-width="2"/>
+      <circle r="25" fill="#125850" stroke="#83dac9" stroke-width="2"/><path d="M-15-6Q-6-20 8-12" stroke="#439f8b" stroke-width="5" stroke-linecap="round" fill="none"/>
+    </g>
+  </defs>
+  <rect width="420" height="288" fill="url(#im-field)"/>
+  <rect width="420" height="288" fill="url(#im-grain)"/>
+  <g class="im-normal">
+    <use href="#im-bcell" transform="translate(303 147) rotate(16) scale(1.12)"/>
+    <use href="#im-cd8" transform="translate(92 174)"/>
+    <use href="#im-regcell" transform="translate(181 83) scale(.84)"/>
+    <g stroke="#71e4cc" stroke-width="3" fill="none" stroke-linecap="round">
+      <path d="M155 108l-12 13m-6-6 12 12M183 125l-4 17m-8-2 16 4"/>
+    </g>
+    <path d="M163 46l-12-15H66M311 69V46H388M84 231v21H25" stroke="#a7bfc2" fill="none"/>
+    <text x="20" y="24" fill="#8eebd3">Regulatory T cell</text>
+    <text x="390" y="39" text-anchor="end" fill="#ffdaa1">Beta cell</text>
+    <text x="22" y="272" fill="#dcd5ff">CD8 T cell</text>
+    <text x="291" y="259" text-anchor="middle" fill="#e3f8f2">Response restrained</text>
+    <path d="M363 201l5 9h-10ZM382 189l5 9h-10ZM383 218l5 9h-10Z" fill="#75f4d7"/>
+  </g>
+  <g class="im-recognition">
+    <path d="M-6-5H427V55Q210 99-6 55Z" fill="#4a447e" stroke="#bbb9f5" stroke-width="5"/>
+    <path d="M-6 225Q201 191 427 225V292H-6Z" fill="#905734" stroke="#f7cc8a" stroke-width="5"/>
+    <g stroke="#d4ccff" stroke-width="13" stroke-linecap="round" fill="none">
+      <path d="M195 61v34l-29 26M224 61v34l27 26"/>
+    </g>
+    <g stroke="#77ddcc" stroke-width="13" stroke-linecap="round" fill="none">
+      <path d="M208 217v-39Q157 180 159 144M208 178Q260 180 258 144"/>
+    </g>
+    <path d="M178 151l12-7 12 3 11-10 11 6 14-1" stroke="#ffd48b" stroke-linecap="round" stroke-linejoin="round" stroke-width="10" fill="none"/>
+    <path d="M163 110H30M255 132l26-12h115M268 165l19 13h106" fill="none" stroke="#abbac1"/>
+    <text x="210" y="44" text-anchor="middle" fill="#f3ecff">CD8 T cell</text>
+    <text x="26" y="102" fill="#e3e0ff">T-cell receptor</text>
+    <text x="395" y="112" text-anchor="end" fill="#ffdb99">Peptide</text>
+    <text x="393" y="170" text-anchor="end" fill="#8eebd3">HLA class I</text>
+    <text x="210" y="252" text-anchor="middle" fill="#fff5d7">Beta cell membrane</text>
+  </g>
+  <g class="im-injury">
+    <use href="#im-bcell" transform="translate(286 144) scale(1.17)" opacity=".62"/>
+    <use href="#im-cd8" transform="translate(129 142) scale(1.33)"/>
+    <path d="M193 123L211 112M202 138H222M199 153l19 9M191 168l18 16" stroke="#ffa897" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M248 99l-16 23 10 13-10 23 16 21" stroke="#ffc2a4" stroke-width="2" fill="none"/>
+    <path d="M65 46H134V70M278 69V46H369M211 176l-8 54h-32" stroke="#abbac1" fill="none"/>
+    <text x="21" y="35" fill="#dcd5ff">Activated CD8 T cell</text>
+    <text x="395" y="35" text-anchor="end" fill="#ffd7a6">Beta cell</text>
+    <text x="207" y="254" text-anchor="middle" fill="#ffbaaa">Injury at cell contact</text>
+  </g>
+  <g class="im-function">
+    <path d="M19 151h380M210 41v205" stroke="#83a3a8" stroke-opacity=".45" stroke-dasharray="4 5"/>
+    <g transform="translate(101 126) scale(.54)">
+      <use href="#im-bcell" x="-70" y="-46"/><use href="#im-bcell" x="58" y="-53"/><use href="#im-bcell" y="58"/>
+    </g>
+    <g transform="translate(314 126) scale(.54)">
+      <use href="#im-bcell" x="-70" y="-46" opacity=".13"/><use href="#im-bcell" x="58" y="-53" opacity=".13"/><use href="#im-bcell" y="58"/>
+    </g>
+    <path d="M66 191l6 10H60Zm26 18 6 10H86Zm27-14 6 10h-12Zm24 14 6 10h-12ZM310 202l6 10h-12Z" fill="#7be4ca"/>
+    <g text-anchor="middle">
+      <text x="100" y="35" fill="#f8e1bb">More working cells</text><text x="316" y="35" fill="#f8e1bb">Fewer working cells</text>
+      <text x="100" y="254" fill="#9cead8">More insulin</text><text x="316" y="254" fill="#9cead8">Less insulin</text>
+    </g>
+  </g>
+</svg>
+      <div class="immune-key"><span>● Beta cell</span><span>◆ CD8 T cell</span><span>✳ Regulatory T cell</span></div>
+    </div>
+    <div class="explain">
+      <div aria-live="polite" aria-atomic="true">
+        <span class="kicker" id="immune-position">01 / 04 · Immune tolerance</span>
+        <h3 id="immune-headline">Recognition can be harmless</h3>
+        <p id="immune-copy">Some T cells can recognize proteins in our own tissues. Several safeguards, including regulatory T cells, normally restrain them. The beta cell can keep making insulin.</p>
+        <p id="immune-observation">In a human donor study, researchers found islet-reactive CD8 T cells in the blood of people both with and without type 1 diabetes.</p>
+        <a id="immune-cite" href="https://pubmed.ncbi.nlm.nih.gov/29429978/">Read the donor study ↗</a>
+      </div>
+      <div class="immune-pager" hidden>
+        <button id="immune-back" disabled>Back</button>
+        <button id="immune-next">Next · Recognition →</button>
+      </div>
+    </div>
+  </div>
+  <p class="note">These are four views of a mechanism, separate from clinical stages 1–3. Events can overlap. Different islets can be affected at different times. This illustration cannot tell when or why a particular person developed T1D.</p>
+  <details class="fold">
+    <summary>Why beta cells? What starts the attack?</summary>
+    <p>Beta cells make large amounts of insulin. Fragments of its precursor are among several targets that immune cells can recognize. A beta cell can display such a fragment on a surface protein called HLA class I. An activated CD8 T cell with a matching receptor can damage the cell.</p>
+    <p>Other immune cells take part. Antigen-presenting cells show protein fragments to helper T cells, which can help coordinate the response. Regulatory T cells help keep it in check. Genes, including HLA variants, and environmental factors influence risk. The precise trigger in an individual usually remains unknown.</p>
+    <p>In a 2026 study of donated pancreases, highly beta-cell-reactive CD8 T cells were concentrated in donors with T1D. This tissue evidence helps explain why studying blood alone can miss part of the picture. It cannot establish what started the disease.</p>
+    <p class="refs"><a href="https://pubmed.ncbi.nlm.nih.gov/42327043/">2026 donor study ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12312826/">Immunology review ↗</a><a href="https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes">NIDDK causes ↗</a></p>
+  </details>
+  <details class="fold">
+    <summary>What can a blood test tell us?</summary>
+    <p><b>Islet autoantibodies</b> are clues that an immune response has developed. They can appear years before symptoms. They cannot count surviving beta cells or show exactly how much injury is happening today.</p>
+    <p><b>C-peptide</b> is released when living cells secrete insulin. It can still be measurable after diagnosis. As working beta cells are lost or become less effective, the body can struggle to respond to meals. Supplied insulin can lower glucose without producing C-peptide.</p>
+    <p class="refs"><a href="https://www.trialnet.org/t1d-facts">TrialNet staging ↗</a><a href="https://medlineplus.gov/ency/article/003701.htm">C-peptide test ↗</a></p>
+  </details>
+  <div class="thought" id="immune-experiment">
+    <h3>Would stopping the attack be enough?</h3>
+    <p>Change one condition at a time. Try quieting the attack while only a few working cells remain.</p>
+    <div class="experiment-ui" hidden>
+      <div class="experiment-control">
+        <fieldset><legend>Immune attack</legend><button data-assault="active" aria-pressed="true">Active</button><button data-assault="quiet">Quiet</button></fieldset>
+        <fieldset><legend>Working beta cells</legend><button data-reserve="few" aria-pressed="true">Few</button><button data-reserve="many">Many</button></fieldset>
+      </div>
+      <div class="experiment-result" data-assault="active" data-reserve="few">
+        <div class="mini-islet" aria-hidden="true">
+          <span class="sentinel">◆</span>
+          <span class="cluster"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="sentinel">◆</span>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <b id="result-name"></b>
+          <p id="result-copy"></p>
+          <a id="result-link" href="#zimislecel"></a>
+        </div>
+      </div>
+    </div>
+    <noscript><p>Stopping injury could preserve remaining function. If very few cells remain, making enough insulin may also require restoring or replacing cells. New cells still need protection.</p></noscript>
+    <p class="note">A thought experiment. The dots are symbolic. These controls change assumptions, not treatment effects or predicted insulin levels. The linked studies test parts of each question.</p>
+  </div>
+  <details class="fold">
+    <summary>Check yourself · A graft makes C-peptide. What does that prove?</summary>
+    <p>The graft can secrete insulin if the signal comes from its cells. To assess independence, check how long the recipient went without supplied insulin, glucose control, severe lows and immune medications. See <a href="#up421">the one-person UP421 report</a>.</p>
+  </details>
+</section>
   <section id="mechanism">
     <h2>Follow the signal after a meal</h2>
     <div class="choices" role="group" aria-label="Compare mechanisms" hidden>
@@ -494,6 +701,104 @@
   choose('usual');
   filter('All');
   if (location.hash) reveal(location.hash);
+})();
+(() => {
+  const root = document.getElementById('autoimmunity');
+  const byId = id => document.getElementById(id);
+  const buttons = Array.from(root.querySelectorAll('[data-immune-step]'));
+  const panel = root.querySelector('.immune-lab');
+  const header = byId('immune-headline');
+  const source = byId('immune-cite');
+  const scenes = {
+    restraint: {
+      label: 'Immune tolerance', title: header.textContent,
+      copy: byId('immune-copy').textContent,
+      observation: byId('immune-observation').textContent,
+      citation: source.textContent, url: source.getAttribute('href'),
+      description: byId('immune-description').textContent
+    },
+    recognition: {
+      label: 'At the cell surface', title: 'What does a T cell see?',
+      copy: 'A beta cell displays tiny pieces of its proteins, called peptides, in a holder called HLA class I. A CD8 T cell can recognize a particular peptide and holder together through its receptor.',
+      observation: 'In human cell studies, a target was a piece of the protein used to make insulin. Displaying peptides is routine. A match alone does not explain an attack.',
+      citation: 'See the molecular study ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/22245737/',
+      description: 'A T-cell receptor faces a peptide held by an HLA class I molecule on the beta cell surface.'
+    },
+    injury: {
+      label: 'Inside an islet', title: 'An immune response causes injury',
+      copy: 'When immune restraint fails, an activated CD8 T cell that recognizes the beta cell can deliver signals that trigger cell death. Inflammation and other immune cells can add to the damage.',
+      observation: 'Studies of donated pancreases found strongly beta-cell-reactive CD8 T cells enriched in people with T1D. Researchers are still investigating why the response starts.',
+      citation: 'Read the 2026 tissue study ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/42327043/',
+      description: 'An activated CD8 T cell contacts a beta cell. Marks at the contact surface indicate injury.'
+    },
+    function: {
+      label: 'After a meal', title: 'Less insulin is available',
+      copy: 'With fewer functioning beta cells, the same meal can prompt a weaker insulin response. Muscle takes up less glucose in response to insulin and the liver may release more glucose.',
+      observation: 'Some cells may still make insulin after diagnosis. Try changing immune activity and the number of working cells separately below.',
+      citation: 'Try the two controls ↓', url: '#immune-experiment',
+      description: 'Two illustrative islets after the same meal. The group with fewer functioning cells releases less insulin.'
+    }
+  };
+  const back = byId('immune-back');
+  const next = byId('immune-next');
+  let selected = 0;
+  function select(index) {
+    if (index < 0 || index >= buttons.length) return;
+    selected = index;
+    const name = buttons[index].dataset.immuneStep;
+    const scene = scenes[name];
+    panel.dataset.scene = name;
+    buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+    byId('immune-position').textContent = '0' + (index + 1) + ' / 04 · ' + scene.label;
+    header.textContent = scene.title;
+    byId('immune-copy').textContent = scene.copy;
+    byId('immune-observation').textContent = scene.observation;
+    byId('immune-description').textContent = scene.description;
+    source.href = scene.url;
+    source.textContent = scene.citation;
+    back.disabled = index === 0;
+    next.textContent = index === buttons.length - 1 ? 'Start over ↺' : 'Next · ' + buttons[index + 1].textContent + ' →';
+  }
+  buttons.forEach((button, i) => button.addEventListener('click', () => select(i)));
+  function advance(index) {
+    select(index);
+    const bar = root.querySelector('.immune-steps');
+    if (bar.getBoundingClientRect().top < 0) {
+      buttons[index].focus({preventScroll:true});
+      bar.scrollIntoView({block:'start'});
+    }
+  }
+  next.addEventListener('click', () => advance((selected + 1) % buttons.length));
+  back.addEventListener('click', () => advance(selected - 1));
+  const result = root.querySelector('.experiment-result');
+  const findings = {
+    active_few: ['Little reserve, ongoing damage', 'The remaining cells may still make some insulin. Replacing cells could restore output, but a new graft also needs protection.', 'zimislecel', 'What did replacement achieve?'],
+    quiet_few: ['Preserved cells can still be too few', 'Quieting an attack can spare remaining cells. It cannot by itself bring lost cells back. Try changing the number of working cells.', 'protect', 'How did researchers measure preservation?'],
+    active_many: ['Working cells can be at risk', 'Glucose can still be in the usual range while autoimmunity is present. Researchers ask whether slowing the attack can delay clinical disease.', 'tn10', 'How did TN-10 measure delay?'],
+    quiet_many: ['A goal for long-term recovery', 'Enough protected cells could respond to meals. For a graft, researchers also need to address donor rejection, safety and how long function lasts.', 'up421', 'What has protection achieved so far?']
+  };
+  function compare() {
+    const {assault, reserve} = result.dataset;
+    const [title, copy, study, question] = findings[assault + '_' + reserve];
+    byId('result-name').textContent = title;
+    byId('result-copy').textContent = copy;
+    byId('result-link').textContent = question + ' ↓';
+    byId('result-link').href = '#' + study;
+    root.querySelectorAll('fieldset button').forEach(b => {
+      const on = b.dataset.assault === assault || b.dataset.reserve === reserve;
+      b.setAttribute('aria-pressed', String(on));
+    });
+  }
+  root.querySelectorAll('fieldset button').forEach(button => {
+    button.addEventListener('click', () => {
+      if (button.dataset.assault) result.dataset.assault = button.dataset.assault;
+      if (button.dataset.reserve) result.dataset.reserve = button.dataset.reserve;
+      compare();
+    });
+  });
+  compare();
+  select(0);
+  root.querySelectorAll('[hidden]').forEach(el => el.hidden = false);
 })();
 </script>
 </body></html>

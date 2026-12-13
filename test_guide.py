@@ -59,6 +59,17 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(len(re.findall(r"<button data-mode=", page)), 5)
         ET.fromstring(read("src/scene.svg"))
         ET.fromstring(read("durability.svg"))
+        ET.fromstring(read("src/immunity.svg"))
+
+    def test_immune_walkthrough(self):
+        page = read("index.html")
+        self.assertEqual(re.findall(r'<button data-immune-step="(.*?)"', page),
+                         ["restraint", "recognition", "injury", "function"])
+        for condition in ("quiet", "active"):
+            for cells in ("few", "many"):
+                self.assertIn(condition + "_" + cells + ":", page)
+        for pmid in ("29429978", "22245737", "42327043"):
+            self.assertIn("pubmed.ncbi.nlm.nih.gov/" + pmid, page)
 
     def test_durability_points_are_cohort_estimates(self):
         cohort = next(s for s in self.data if s["id"] == "alberta")

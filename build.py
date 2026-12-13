@@ -70,6 +70,8 @@ def build():
     data = json.loads(read("data/evidence.json"))
     series = next(s["series"] for s in data if s["id"] == "alberta")
     guide = read("src/guide.html").replace("@@SCENE@@", read("src/scene.svg"))
+    immune = read("src/immunity.html").replace("@@IMMUNE_ART@@", read("src/immunity.svg"))
+    guide = guide.replace("@@IMMUNITY@@", immune)
     guide = guide.replace("@@CHART@@", chart(series)).replace("@@STUDIES@@", "".join(map(row, data)))
     page = f'''<!doctype html>
 <html lang="en"><head>
@@ -80,12 +82,14 @@ def build():
 <style>body{{margin:0 auto;background:#10191c;max-width:1020px;color-scheme:dark}}</style>
 <style id="research-style">
 {read("src/guide.css")}
+{read("src/immunity.css")}
 </style>
 </head><body><main>
 {guide}
 </main>
 <script>
 {read("src/guide.js")}
+{read("src/immunity.js")}
 </script>
 </body></html>
 '''
