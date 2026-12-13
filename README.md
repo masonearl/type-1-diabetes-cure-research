@@ -10,7 +10,7 @@ Open [index.html](index.html) locally in a browser to explore [the autoimmune re
 
 Follow tolerance, recognition at the cell surface, injury and the resulting change in insulin secretion. Then vary two assumptions independently. If only a few cells are left, what does quieting the attack actually fix?
 
-[Human donor evidence](https://pubmed.ncbi.nlm.nih.gov/29429978/), [a molecular study](https://pubmed.ncbi.nlm.nih.gov/22245737/) and [2026 tissue research](https://pubmed.ncbi.nlm.nih.gov/42327043/) illustrate different parts of the same question. The four views are conceptual. They are not the clinical stages or a prediction of an individual’s disease course.
+[Human donor evidence](https://pubmed.ncbi.nlm.nih.gov/29429978/), [a molecular study](https://pubmed.ncbi.nlm.nih.gov/22245737/) and [a 2026 preprint on pancreatic tissue](https://pubmed.ncbi.nlm.nih.gov/42327043/) illustrate different parts of the same question. The four views illustrate a mechanism. Clinical stages have separate definitions and an individual’s disease course can vary.
 
 ## What has actually changed?
 

@@ -23,8 +23,8 @@
     injury: {
       label: 'Inside an islet', title: 'An immune response causes injury',
       copy: 'When immune restraint fails, an activated CD8 T cell that recognizes the beta cell can deliver signals that trigger cell death. Inflammation and other immune cells can add to the damage.',
-      observation: 'Studies of donated pancreases found strongly beta-cell-reactive CD8 T cells enriched in people with T1D. Researchers are still investigating why the response starts.',
-      citation: 'Read the 2026 tissue study ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/42327043/',
+      observation: 'In a 2026 preprint, researchers reported more strongly beta-cell-reactive CD8 T cells in donated pancreases from people with T1D. Researchers are still investigating why the response starts.',
+      citation: 'Read the donor preprint ↗', url: 'https://pubmed.ncbi.nlm.nih.gov/42327043/',
       description: 'An activated CD8 T cell contacts a beta cell. Marks at the contact surface indicate injury.'
     },
     function: {

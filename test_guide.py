@@ -61,6 +61,12 @@ class EvidenceTests(unittest.TestCase):
         ET.fromstring(read("durability.svg"))
         ET.fromstring(read("src/immunity.svg"))
 
+    def test_tissue_preprint_is_labelled(self):
+        html = build()["index.html"]
+        self.assertIn("2026 donor preprint", html)
+        self.assertIn("Read the donor preprint", html)
+        self.assertIn("has not been peer reviewed", html)
+
     def test_immune_walkthrough(self):
         page = read("index.html")
         self.assertEqual(re.findall(r'<button data-immune-step="(.*?)"', page),
